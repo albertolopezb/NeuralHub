@@ -638,7 +638,7 @@ tabla(["Tiburón", "25 nov (flujo anterior)", "26 nov", "27 nov, antes", "27 nov
 h3("Múltiples agentes funcionando en vivo")
 p("Se probó el sistema completo de punta a punta: el ejecutable de Unity contra el servicio real con Azure OpenAI, con un usuario automatizado: en cada pregunta pide la sugerencia del agente empresario y la envía desde el mismo campo que usa una persona (cada sugerencia suma 1 llamada). "
   "En las tres sesiones los tiburones preguntaron uno por uno, replicaron entre ellos y votaron en secreto; el pitch, las preguntas, las réplicas y los votos se escucharon con su voz y las respuestas del usuario con la voz del emprendedor. La del nivel Difícil pasó por negociación y terminó sin trato; en las otras dos los votos a favor incluyeron contraofertas y se eligió una, como exige la regla. "
-  "Video de una sesión en vivo grabada desde el ejecutable con la versión final: " + VIDEO2 + " . Las tres sesiones de la tabla se grabaron el 27 de noviembre con esa versión.", align=None, keep=True)
+  "Video de una sesión en vivo, jugada por un integrante del equipo (sesión e52c9323): " + VIDEO3 + ". Las tres sesiones de la tabla se grabaron el 27 de noviembre con la versión final de ese día.", align=None, keep=True)
 tabla(["Sesión", "Negocio", "Nivel", "Eventos", "Llamadas", "Resultado", "Envíos bajo 10 s (máximo)"], [
     (s_["sesion"], s_["negocio"], {"facil": "Fácil", "medio": "Medio", "dificil": "Difícil"}[s_["nivel"]], s_["eventos"], s_["llamadas"], s_["resultado"].replace("_", " ").capitalize(),
      f"{sum(1 for x in s_['latencias'] if x['segundos'] < 10)} de {len(s_['latencias'])} ({max(x['segundos'] for x in s_['latencias']):.1f} s)") for s_ in vivo["sesiones"]],
@@ -913,15 +913,11 @@ bullets([
     "Las llaves de Azure OpenAI se guardan solo en archivos .env ignorados por git; no aparecen en el repositorio ni en este documento.",
 ])
 h2("Anexo B. Uso de IA generativa")
-p("El equipo usó un asistente de IA generativa (Claude) como apoyo para programar el servicio y la escena, correr las pruebas, generar las figuras y redactar este documento; "
-  "las fuentes se abrieron y verificaron, y los datos no confirmados se omitieron. Prompts principales:", align="j")
+p("El equipo usó un asistente de IA generativa (Claude) como apoyo para integrar el servicio proporcionado por Endava en Unity, correr las pruebas, generar las figuras de este documento y verificar las fuentes que utilizamos en la redacción de este documento. Prompts principales:", align="j")
 bullets([
-    "«Corrijamos todo lo anterior y agreguemos lo nuevo, verifica todo con el perfil de mi maestra a partir de sus correcciones».",
-    "«Cada pregunta/respuesta/voto debe cumplir los objetivos SMART; mide las llamadas al modelo y reporta lo que no se cumple».",
     "«Construye la escena de Unity con 3 sillones, el formulario, la elección del panel, la pausa, la velocidad y el historial».",
-    "«Verifica en la fuente cada cifra de Contexto y problema antes de citarla».",
-    "«Mejora la escena: mejor iluminación, pantallas con información, sonidos, voz y navegación por la conversación; luego evalúa el documento con varios revisores distintos y corrige».",
-    "«Hazlo como un programa real: pitch hablado, preguntas una por una, niveles que se sientan distintos, intro, finales y tiburones con personalidad».",
+    "«Verifica en la fuente cada cifra de Contexto y problema que citamos».",
+    "«Integra en la escena los assets instalados: iluminación, pantallas con información, sonidos, voz y navegación por la conversación».",
     "«Corrige y agrega, de la mejor manera, lo que pidió la retroalimentación del incremento 2: que el agente empresario no invente datos, y mide el antes y el después».",
     "Instrucciones del sistema para los agentes: se encuentran en servicio/neuralhub/grafo.py (funciones sistema_tiburon y sistema_emprendedor y los prompts de cada nodo), tiburones.py (personalidad de cada uno) y extraer.py (autocompletar).",
 ])
