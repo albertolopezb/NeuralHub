@@ -281,37 +281,6 @@ p("Gestión del proyecto: " + SHEET, align="c", size=10, color=GRAY, after=0)
 doc.add_page_break()
 
 # ---------- correcciones atendidas ----------
-h1("Correcciones atendidas")
-p("El primer incremento obtuvo 100/100. Sus dos observaciones (que no restaron puntos) y dónde se atendieron (las correcciones de la retroalimentación del incremento 2 están en el Anexo C):", align="j", keep=True)
-tabla(["Observación del primer incremento", "Cómo se atendió", "Sección"], [
-    ("HU-08 dice solo «usuario»; especifiquen de qué tipo es.",
-     "HU-08 ahora es «Como emprendedor o espectador…». Se revisaron todas las historias: ninguna usa un usuario genérico, y se agregaron HU-10 (emprendedor, voz) y HU-11 (espectador, voces y pantallas).", "6"),
-    ("Siguen clasificando el entorno como estático; con la negociación y la segunda votación, revisen si eso sigue aplicando.",
-     "Se reclasificó como dinámico: en la votación los tres tiburones deliberan al mismo tiempo, así que los otros actúan mientras uno decide (los votos se registran y publican juntos). Fuera de ese momento el grafo avanza por turnos; el alcance se explica en la tabla del entorno.", "7.2"),
-], anchos=[5.6, 9.2, 2.2])
-h2("Correcciones del anteproyecto (atendidas en el primer incremento)")
-p("Se conservan para dar trazabilidad. Cada comentario de la retroalimentación del anteproyecto (80/100) y la sección donde se atendió:", align="j", keep=True)
-tabla(["Comentario de la profesora", "Cómo se atendió", "Sección"], [
-    ("El problema es genérico; falta fundamentar con datos cómo deciden los inversionistas reales.",
-     "Se reescribió con datos verificados: encuesta a 885 inversionistas de riesgo, cifras de evaluación y cierre de tratos, fracaso de startups y supervivencia de negocios en México.", "3"),
-    ("Los objetivos específicos no tienen métrica.",
-     "Diez objetivos SMART (desde el primer incremento) con sprint, métrica con umbral, conjunto de prueba fijo y estado medido.", "4"),
-    ("Contradicción: en las creencias el tiburón conoce los votos emitidos, pero en el entorno no.",
-     "La votación es secreta y simultánea. Las creencias ya no incluyen votos ajenos; solo después de publicarse la primera votación (en la negociación) conoce quién votó qué y por qué.", "7.1, 7.2"),
-    ("Dicen que los tiburones debaten, pero no hay mensajes de tiburón a tiburón.",
-     "Se creó el mensaje RÉPLICA (tiburón → tiburón), una por ronda, presente en el grafo, la tabla de mensajes, la figura de comunicaciones, el código y la escena.", "7.3, 7.5, 8.1"),
-    ("Seis jueces son muchos (≈40 llamadas): ¿se van a seleccionar entre ellos?",
-     "Hay 6 tiburones y en cada sesión participan 3, recomendados por una regla en Python (0 llamadas) y elegidos por el usuario. Presupuesto: máximo 19 llamadas si el usuario responde sin ayuda; medido en las 15 sesiones de prueba (guion fijo): máximo %d. En vivo, las sesiones con ayuda usaron de 24 a 28 porque cada recomendación que el usuario pide suma una (tope 37)." % llam_max, "7, 7.3"),
-    ("Escena: no se describen los controles del usuario.",
-     "Se describen y se construyeron en Unity: formulario, elección de panel, respuestas, negociación, pausa, velocidad, anterior, siguiente e ir a un turno, voz y silencio, historial y repetir sesión.", "8.1"),
-    ("Portada, créditos e identidad (10/10) y roles por integrante.",
-     "Se conservan el logo, los colores y los roles de cada integrante; se agregó un encabezado con el nombre del equipo en todas las páginas.", "Portada, 2"),
-    ("Restricciones (10/10): concretas y cuantificadas.",
-     "Se mantienen y se actualizan las cifras (6 tiburones con 3 activos, máximo de llamadas, controles del usuario, un solo escenario).", "5"),
-    ("Gestión: sin lista de actividades, responsables, fechas ni herramienta.",
-     "Hoja de gestión con product backlog, sprint backlog, calendario, bitácoras y matriz de participación, y resumen en este documento.", "9"),
-], anchos=[5.6, 9.2, 2.2])
-
 # ---------- 1 introducción ----------
 h1("1. Introducción")
 p("Cuando una persona emprendedora presenta su idea a inversionistas, rara vez sabe qué criterio pesó en su decisión ni cuánto habría cambiado el resultado con otros datos. "
@@ -921,7 +890,9 @@ bullets([
     "«Corrige y agrega, de la mejor manera, lo que pidió la retroalimentación del incremento 2: que el agente empresario no invente datos, y mide el antes y el después».",
     "Instrucciones del sistema para los agentes: se encuentran en servicio/neuralhub/grafo.py (funciones sistema_tiburon y sistema_emprendedor y los prompts de cada nodo), tiburones.py (personalidad de cada uno) y extraer.py (autocompletar).",
 ])
-h2("Anexo C. Correcciones de esta entrega")
+h2("Anexo C. Correcciones")
+p("Comentarios de la retroalimentación de cada entrega y dónde se atendieron, de la más reciente a la más antigua.", align="j", keep=True)
+h3("C.1 Retroalimentación del incremento 2 (100/100)")
 p("El incremento 2 obtuvo 100/100 y su retroalimentación pidió dos cosas para la entrega final. Comentario, qué se cambió y dónde:", align="j", keep=True)
 tabla(["Comentario de la retroalimentación del incremento 2", "Qué se cambió", "Sección"], [
     ("Agregar en Anexos la tabla de correcciones de esta entrega (comentario → qué cambiaron → sección).",
@@ -930,6 +901,37 @@ tabla(["Comentario de la retroalimentación del incremento 2", "Qué se cambió"
      f"El agente ahora entrega oraciones con cita literal de la ficha y una verificación en Python descarta lo que no se puede comprobar (sin llamadas extra). Medido con las {aa['respuestas']} preguntas de prueba: las respuestas con afirmaciones sin respaldo pasaron de {aa['con_afirmaciones_sin_respaldo']} a {ad['con_afirmaciones_sin_respaldo']} y las cifras no respaldadas de {aa['con_cifras_sin_respaldo']} a {ad['con_cifras_sin_respaldo']}; se declaran los límites.",
      "10 (Resultados); 7.1; 7.5; Anexos A y B"),
 ], anchos=[5.6, 8.9, 2.5], size=9)
+h3("C.2 Retroalimentación del incremento 1 (100/100)")
+p("Sus dos observaciones (que no restaron puntos) y dónde se atendieron:", align="j", keep=True)
+tabla(["Observación del primer incremento", "Cómo se atendió", "Sección"], [
+    ("HU-08 dice solo «usuario»; especifiquen de qué tipo es.",
+     "HU-08 ahora es «Como emprendedor o espectador…». Se revisaron todas las historias: ninguna usa un usuario genérico, y se agregaron HU-10 (emprendedor, voz) y HU-11 (espectador, voces y pantallas).", "6"),
+    ("Siguen clasificando el entorno como estático; con la negociación y la segunda votación, revisen si eso sigue aplicando.",
+     "Se reclasificó como dinámico: en la votación los tres tiburones deliberan al mismo tiempo, así que los otros actúan mientras uno decide (los votos se registran y publican juntos). Fuera de ese momento el grafo avanza por turnos; el alcance se explica en la tabla del entorno.", "7.2"),
+], anchos=[5.6, 9.2, 2.2])
+h3("C.3 Retroalimentación del anteproyecto (80/100), atendida en el primer incremento")
+p("Se conservan para dar trazabilidad. Cada comentario de la retroalimentación del anteproyecto (80/100) y la sección donde se atendió:", align="j", keep=True)
+tabla(["Comentario de la profesora", "Cómo se atendió", "Sección"], [
+    ("El problema es genérico; falta fundamentar con datos cómo deciden los inversionistas reales.",
+     "Se reescribió con datos verificados: encuesta a 885 inversionistas de riesgo, cifras de evaluación y cierre de tratos, fracaso de startups y supervivencia de negocios en México.", "3"),
+    ("Los objetivos específicos no tienen métrica.",
+     "Diez objetivos SMART (desde el primer incremento) con sprint, métrica con umbral, conjunto de prueba fijo y estado medido.", "4"),
+    ("Contradicción: en las creencias el tiburón conoce los votos emitidos, pero en el entorno no.",
+     "La votación es secreta y simultánea. Las creencias ya no incluyen votos ajenos; solo después de publicarse la primera votación (en la negociación) conoce quién votó qué y por qué.", "7.1, 7.2"),
+    ("Dicen que los tiburones debaten, pero no hay mensajes de tiburón a tiburón.",
+     "Se creó el mensaje RÉPLICA (tiburón → tiburón), una por ronda, presente en el grafo, la tabla de mensajes, la figura de comunicaciones, el código y la escena.", "7.3, 7.5, 8.1"),
+    ("Seis jueces son muchos (≈40 llamadas): ¿se van a seleccionar entre ellos?",
+     "Hay 6 tiburones y en cada sesión participan 3, recomendados por una regla en Python (0 llamadas) y elegidos por el usuario. Presupuesto: máximo 19 llamadas si el usuario responde sin ayuda; medido en las 15 sesiones de prueba (guion fijo): máximo %d. En vivo, las sesiones con ayuda usaron de 24 a 28 porque cada recomendación que el usuario pide suma una (tope 37)." % llam_max, "7, 7.3"),
+    ("Escena: no se describen los controles del usuario.",
+     "Se describen y se construyeron en Unity: formulario, elección de panel, respuestas, negociación, pausa, velocidad, anterior, siguiente e ir a un turno, voz y silencio, historial y repetir sesión.", "8.1"),
+    ("Portada, créditos e identidad (10/10) y roles por integrante.",
+     "Se conservan el logo, los colores y los roles de cada integrante; se agregó un encabezado con el nombre del equipo en todas las páginas.", "Portada, 2"),
+    ("Restricciones (10/10): concretas y cuantificadas.",
+     "Se mantienen y se actualizan las cifras (6 tiburones con 3 activos, máximo de llamadas, controles del usuario, un solo escenario).", "5"),
+    ("Gestión: sin lista de actividades, responsables, fechas ni herramienta.",
+     "Hoja de gestión con product backlog, sprint backlog, calendario, bitácoras y matriz de participación, y resumen en este documento.", "9"),
+], anchos=[5.6, 9.2, 2.2])
+
 # número de página en el pie
 def pie():
     f = sec.footer.paragraphs[0]; f.alignment = WD_ALIGN_PARAGRAPH.CENTER
