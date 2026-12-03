@@ -1,0 +1,459 @@
+{
+  "id": "e38c9588",
+  "modo": "autopiloto",
+  "ayuda": false,
+  "nivel": "medio",
+  "panel": [
+    "tiburon_financiero",
+    "tiburona_consumo",
+    "tiburon_negociador"
+  ],
+  "pitch": {
+    "nombre": "GreenPlate",
+    "sector": "alimentos_y_bebidas",
+    "etapa": "primeras_ventas",
+    "problema": "Los restaurantes usan unicel y plástico que contaminan y que cada vez se regulan más.",
+    "solucion": "Contenedores de comida biodegradables hechos de fibra de plantas que se degradan en 90 días.",
+    "mercado_objetivo": "Restaurantes, apps de entrega y consumidores conscientes del ambiente en el área metropolitana de Monterrey.",
+    "modelo_ingresos": "Venta directa a restaurantes y mayoreo a tiendas, con margen por pieza.",
+    "competencia": "Proveedores de unicel (más baratos) y otras marcas de cartón compostable.",
+    "diferenciador": "Costo por pieza 15 % menor que el cartón compostable y resistencia al calor.",
+    "validacion": "Alianzas con 10 restaurantes locales y cartas de intención de 2 cadenas regionales.",
+    "propiedad_intelectual": "ninguna",
+    "equipo_fundadores": 2,
+    "equipo_roles": "Operaciones y desarrollo de producto",
+    "equipo_dedicacion": "tiempo completo",
+    "equipo_experiencia": "Un fundador con experiencia en manufactura de empaques.",
+    "monto_mxn": 250000,
+    "porcentaje": 20,
+    "uso_fondos": "Aumentar la producción, certificaciones y distribución.",
+    "ventas_12m_mxn": null,
+    "margen_bruto_pct": null,
+    "gasto_mensual_mxn": null,
+    "discurso": "¡Hola, tiburones! Cada comida para llevar suele venir en unicel o plástico que tarda siglos en desaparecer. Nosotros hacemos GreenPlate: contenedores de fibra de plantas que aguantan el calor y se degradan en 90 días. Se los vendemos directo a restaurantes y a tiendas por mayoreo. Ya trabajamos con 10 restaurantes de Monterrey y dos cadenas nos firmaron cartas de intención. Estamos pidiendo 250 mil pesos a cambio del 20 por ciento de la empresa para producir más y certificarnos. ¿Quién quiere cambiar el plato con nosotros?"
+  },
+  "eventos": [
+    {
+      "n": 1,
+      "ronda": 0,
+      "tipo": "PITCH",
+      "emisor": "emprendedor",
+      "destino": "tiburones",
+      "texto": "¡Hola, tiburones! Cada comida para llevar suele venir en unicel o plástico que tarda siglos en desaparecer. Nosotros hacemos GreenPlate: contenedores de fibra de plantas que aguantan el calor y se degradan en 90 días. Se los vendemos directo a restaurantes y a tiendas por mayoreo. Ya trabajamos con 10 restaurantes de Monterrey y dos cadenas nos firmaron cartas de intención. Estamos pidiendo 250 mil pesos a cambio del 20 por ciento de la empresa para producir más y certificarnos. ¿Quién quiere cambiar el plato con nosotros?",
+      "estado": "Presentando",
+      "pitch": {
+        "nombre": "GreenPlate",
+        "sector": "alimentos_y_bebidas",
+        "etapa": "primeras_ventas",
+        "problema": "Los restaurantes usan unicel y plástico que contaminan y que cada vez se regulan más.",
+        "solucion": "Contenedores de comida biodegradables hechos de fibra de plantas que se degradan en 90 días.",
+        "mercado_objetivo": "Restaurantes, apps de entrega y consumidores conscientes del ambiente en el área metropolitana de Monterrey.",
+        "modelo_ingresos": "Venta directa a restaurantes y mayoreo a tiendas, con margen por pieza.",
+        "competencia": "Proveedores de unicel (más baratos) y otras marcas de cartón compostable.",
+        "diferenciador": "Costo por pieza 15 % menor que el cartón compostable y resistencia al calor.",
+        "validacion": "Alianzas con 10 restaurantes locales y cartas de intención de 2 cadenas regionales.",
+        "propiedad_intelectual": "ninguna",
+        "equipo_fundadores": 2,
+        "equipo_roles": "Operaciones y desarrollo de producto",
+        "equipo_dedicacion": "tiempo completo",
+        "equipo_experiencia": "Un fundador con experiencia en manufactura de empaques.",
+        "monto_mxn": 250000,
+        "porcentaje": 20,
+        "uso_fondos": "Aumentar la producción, certificaciones y distribución.",
+        "ventas_12m_mxn": null,
+        "margen_bruto_pct": null,
+        "gasto_mensual_mxn": null,
+        "discurso": "¡Hola, tiburones! Cada comida para llevar suele venir en unicel o plástico que tarda siglos en desaparecer. Nosotros hacemos GreenPlate: contenedores de fibra de plantas que aguantan el calor y se degradan en 90 días. Se los vendemos directo a restaurantes y a tiendas por mayoreo. Ya trabajamos con 10 restaurantes de Monterrey y dos cadenas nos firmaron cartas de intención. Estamos pidiendo 250 mil pesos a cambio del 20 por ciento de la empresa para producir más y certificarnos. ¿Quién quiere cambiar el plato con nosotros?"
+      },
+      "valuacion_mxn": 1250000.0
+    },
+    {
+      "n": 2,
+      "ronda": 0,
+      "tipo": "PANEL",
+      "emisor": "moderador",
+      "destino": "todos",
+      "texto": "Panel de esta sesión: Ramiro Cifuentes (Tiburón financiero), Coral Medina (Tiburona de consumo), Bruno Garza (Tiburón negociador).",
+      "estado": "",
+      "panel": [
+        {
+          "tiburon_id": "tiburon_financiero",
+          "nombre": "Tiburón financiero",
+          "motivo": "te faltan datos de ventas de los últimos 12 meses, margen bruto, gasto mensual; evalúa bien negocios en tu etapa"
+        },
+        {
+          "tiburon_id": "tiburona_consumo",
+          "nombre": "Tiburona de consumo",
+          "motivo": "su perfil encaja con tu sector; evalúa bien negocios en tu etapa"
+        },
+        {
+          "tiburon_id": "tiburon_negociador",
+          "nombre": "Tiburón negociador",
+          "motivo": "su perfil encaja con tu sector; evalúa bien negocios en tu etapa"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "ronda": 1,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburon_financiero",
+      "destino": "emprendedor",
+      "texto": "Soy Ramiro Cifuentes, tiburón financiero. Me dices que el margen es por pieza pero no das números. ¿Cuál es el margen bruto exacto por contenedor y cuánto te cuesta adquirir un cliente restaurante? Eso no cabe en mi hoja de cálculo sin esas cifras.",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 4,
+      "ronda": 1,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburon_financiero",
+      "texto": "No tengo medido el margen bruto exacto por contenedor ni el costo de adquisición de clientes restaurante. Sé que nuestro modelo de ingresos es por venta directa y mayoreo con margen por pieza. Para calcular esos datos analizaría nuestras ventas y gastos asociados por cliente y pieza vendida.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 5,
+      "ronda": 1,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburona_consumo",
+      "destino": "emprendedor",
+      "texto": "Soy Coral Medina, tiburona de consumo. Me dices que ya tienen alianza con 10 restaurantes y cartas de intención con 2 cadenas, ¿qué feedback te ha dado el cliente final o los restaurantes sobre el empaque y si volverían a comprar? No me dices reseñas o reordenes.",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 6,
+      "ronda": 1,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburona_consumo",
+      "texto": "Aún no tengo medido el feedback específico ni datos de reordenes o reseñas. Sin embargo, contamos con alianzas con 10 restaurantes locales y cartas de intención de 2 cadenas regionales, lo que indica interés y validación inicial. Para obtener esa información analizaría las respuestas directas de los restaurantes y consumidores respecto al uso y aceptación de nuestros contenedores biodegradables.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 7,
+      "ronda": 1,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburon_negociador",
+      "destino": "emprendedor",
+      "texto": "Soy Bruno Garza, tiburón negociador. Me dices que pides 20 % por 250 mil pesos, valuación 1.25 M. ¿Qué porcentaje más estás dispuesto a ceder si quiero condiciones claras de control para acelerar la producción y salida a mercado?",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 8,
+      "ronda": 1,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburon_negociador",
+      "texto": "Aún no tengo medido si podemos ceder más porcentaje bajo condiciones claras de control para acelerar la producción y salida a mercado.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 9,
+      "ronda": 1,
+      "tipo": "REPLICA",
+      "emisor": "tiburon_negociador",
+      "destino": "tiburon_financiero",
+      "texto": "Ramiro, coincido contigo. Si no me dices el margen exacto ni el costo por cliente, así no hay trato. Yo necesito números claros para saber si la valuación de 1.25 millones vale la pena. Mientras ellos filosofan, yo firmo con datos.",
+      "estado": "Replicando",
+      "postura": "acuerdo"
+    },
+    {
+      "n": 10,
+      "ronda": 2,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburona_consumo",
+      "destino": "emprendedor",
+      "texto": "Si un restaurante que ya usa tus contenedores biodegradables de fibra de plantas (que aguantan calor) recibe quejas del cliente final sobre fugas o que el empaque se humedece rápido, ¿cómo afectaría eso la percepción de la marca y qué harías para evitar perder ese canal de venta?",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 11,
+      "ronda": 2,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburona_consumo",
+      "texto": "Entiendo que las quejas afectarían la percepción de la marca, pero nuestro diferenciador es la resistencia al calor y un costo 15 % menor que el cartón compostable. Para evitar perder ese canal, mejoraría el producto con base en el feedback directo de los restaurantes y consumidores.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 12,
+      "ronda": 2,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburon_negociador",
+      "destino": "emprendedor",
+      "texto": "Si un competidor lanza un producto similar más barato y con más distribución en Monterrey, ¿qué porcentaje del capital estás dispuesto a ceder para que yo tenga control y pueda reaccionar rápido y proteger la empresa? No me dices eso.",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 13,
+      "ronda": 2,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburon_negociador",
+      "texto": "Aún no tengo medido si podemos ceder más porcentaje bajo condiciones claras de control para acelerar la producción y salida a mercado.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 14,
+      "ronda": 2,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburon_financiero",
+      "destino": "emprendedor",
+      "texto": "Si un restaurante cliente deja de comprar porque encuentra que el costo por pieza ya no es 15 % menor que el cartón compostable, ¿cómo afectaría eso tu margen y costo de adquisición sin que me digas esos números?",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 15,
+      "ronda": 2,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburon_financiero",
+      "texto": "Nuestro diferenciador clave es que el costo por pieza es 15 % menor que el cartón compostable. Si un restaurante deja de comprar por ese motivo, afectaría directamente nuestro margen y el costo de adquisición, ya que perderíamos clientes que valoran ese ahorro. Aún no tengo medido el impacto específico en margen y costo de adquisición en caso de perder clientes por cambio en costo relativo.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 16,
+      "ronda": 2,
+      "tipo": "REPLICA",
+      "emisor": "tiburon_financiero",
+      "destino": "tiburona_consumo",
+      "texto": "Coral, coincido con tu preocupación. Sin datos de margen o impacto en ventas por quejas, solo suposiciones. La respuesta del emprendedor es vaga; mejorar producto con feedback es básico, pero sin números claros sobre consecuencias, eso no cabe en mi hoja de cálculo.",
+      "estado": "Replicando",
+      "postura": "acuerdo"
+    },
+    {
+      "n": 17,
+      "ronda": 3,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburon_negociador",
+      "destino": "emprendedor",
+      "texto": "En tu pitch pides 20 % por 250 mil pesos sin ceder más porcentaje; dime qué porcentaje estás dispuesto a ceder para que yo tenga control total y pueda acelerar certificaciones y distribución, o así no hay trato.",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 18,
+      "ronda": 3,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburon_negociador",
+      "texto": "Ese dato todavía no lo tengo en mi ficha; lo averiguaría y se los compartiría.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 19,
+      "ronda": 3,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburon_financiero",
+      "destino": "emprendedor",
+      "texto": "En tu pitch no das ventas ni gastos mensuales, ¿cuál es el flujo neto mensual actual y cuánto necesitas para cubrir costos fijos y variables? Sin eso, no puedo validar si la valuación de 1.25 M tiene sentido.",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 20,
+      "ronda": 3,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburon_financiero",
+      "texto": "No tengo medido el flujo neto mensual actual ni los gastos mensuales para cubrir costos fijos y variables. Para calcular esos datos analizaría nuestras ventas y gastos asociados para entender el flujo y los costos reales.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 21,
+      "ronda": 3,
+      "tipo": "PREGUNTA",
+      "emisor": "tiburona_consumo",
+      "destino": "emprendedor",
+      "texto": "En tu pitch no dices nada de empaque ni marca visible para el cliente final; ¿cómo garantizas que el canal y el consumidor reconozcan y prefieran tu producto biodegradable frente al unicel o cartón común?",
+      "estado": "Preguntando"
+    },
+    {
+      "n": 22,
+      "ronda": 3,
+      "tipo": "RESPUESTA",
+      "emisor": "emprendedor",
+      "destino": "tiburona_consumo",
+      "texto": "Aún no tengo medido cómo garantizamos que el canal y consumidor reconozcan y prefieran nuestro producto biodegradable frente al unicel o cartón común. Sin embargo, nuestro diferenciador es el costo por pieza 15 % menor que el cartón compostable y la resistencia al calor, que podrían influir en la preferencia. Para averiguarlo, analizaría la aceptación y reconocimiento del producto en puntos de venta y mediante retroalimentación directa de consumidores y restaurantes.",
+      "estado": "Respondiendo"
+    },
+    {
+      "n": 23,
+      "ronda": 3,
+      "tipo": "REPLICA",
+      "emisor": "tiburona_consumo",
+      "destino": "tiburon_negociador",
+      "texto": "Bruno, totalmente de acuerdo contigo. Si no saben cuánto porcentaje ceden para que alguien controle y acelere, es un riesgo para la marca y el canal. Sin control claro, la distribución y certificación pueden tardar mucho, y eso al cliente final le choca.",
+      "estado": "Replicando",
+      "postura": "acuerdo"
+    },
+    {
+      "n": 24,
+      "ronda": 3,
+      "tipo": "VOTO",
+      "emisor": "tiburon_financiero",
+      "destino": "nodo_votacion",
+      "texto": "No me dices margen bruto ni costo de adquisición, tampoco flujo neto ni gastos mensuales. Sin esos datos no puedo validar la valuación de 1,250,000 por 20% a cambio de 250,000; eso no cabe en mi hoja de cálculo.",
+      "estado": "Votando",
+      "decision": "salir",
+      "votacion": 1,
+      "contraoferta_monto_mxn": null,
+      "contraoferta_porcentaje": null
+    },
+    {
+      "n": 25,
+      "ronda": 3,
+      "tipo": "VOTO",
+      "emisor": "tiburona_consumo",
+      "destino": "nodo_votacion",
+      "texto": "El cliente no tiene datos claros de margen, reseñas ni reordenes, y no hay estrategia para posicionar la marca o empaque visible. Piden 250 mil por 20 % sin ceder más. Necesito un mejor control para proteger el canal y la marca. Contraoferta: $250,000 MXN por el 30 %.",
+      "estado": "Votando",
+      "decision": "contraoferta",
+      "votacion": 1,
+      "contraoferta_monto_mxn": 250000.0,
+      "contraoferta_porcentaje": 30.0
+    },
+    {
+      "n": 26,
+      "ronda": 3,
+      "tipo": "VOTO",
+      "emisor": "tiburon_negociador",
+      "destino": "nodo_votacion",
+      "texto": "No me dices margen ni porcentaje para control; la valuación implícita es 1,250,000 por 20%. Sin control claro ni datos financieros, así no hay trato. Te ofrezco 250,000 pesos por 30% con condiciones claras para controlar certificaciones y producción. Contraoferta: $250,000 MXN por el 30 %.",
+      "estado": "Votando",
+      "decision": "contraoferta",
+      "votacion": 1,
+      "contraoferta_monto_mxn": 250000.0,
+      "contraoferta_porcentaje": 30.0
+    },
+    {
+      "n": 27,
+      "ronda": 3,
+      "tipo": "OFERTA",
+      "emisor": "emprendedor",
+      "destino": "tiburones",
+      "texto": "Elijo la condición de Tiburona de consumo. $250,000 MXN por el 30 %.",
+      "estado": "Negociando"
+    },
+    {
+      "n": 28,
+      "ronda": 3,
+      "tipo": "DECISION",
+      "emisor": "nodo_votacion",
+      "destino": "todos",
+      "texto": "TRATO: $250,000 MXN por el 30 % de la empresa.",
+      "estado": "Reaccionando",
+      "resultado": "TRATO",
+      "condiciones": {
+        "monto_mxn": 250000.0,
+        "porcentaje": 30.0,
+        "origen": "tiburona_consumo"
+      }
+    },
+    {
+      "n": 29,
+      "ronda": 3,
+      "tipo": "REPORTE",
+      "emisor": "servicio",
+      "destino": "emprendedor",
+      "texto": "Fortalezas: Producto biodegradable con resistencia al calor y costo 15% menor que cartón compostable.; Validación inicial con alianzas en 10 restaurantes y cartas de intención de 2 cadenas regionales.; Equipo con experiencia en manufactura de empaques y dedicación de tiempo completo.. Alertas: Falta de datos financieros clave: margen bruto, costos de adquisición, flujo y gastos mensuales.; Ausencia de métricas de feedback, reordenes y percepción real del cliente final.; Incertidumbre sobre porcentaje a ceder para control y aceleración de producción y distribución.. Siguientes pasos: Medir y documentar márgenes brutos, costos de adquisición de clientes, flujo neto y gastos mensuales para presentar datos financieros claros.; Recolectar y analizar feedback específico de clientes y consumidores finales, incluyendo reseñas y datos de reordenes.; Definir claramente el porcentaje de participación a ceder para un inversionista que aporte control y acelere producción y distribución, y establecer condiciones claras para ello..",
+      "estado": "",
+      "reporte": {
+        "por_tiburon": [
+          {
+            "tiburon_id": "tiburon_financiero",
+            "calificacion": 2,
+            "frase_clave": "No me dices margen bruto ni costo de adquisición, tampoco flujo neto ni gastos mensuales. Sin esos datos no puedo validar la valuación de 1,250,000 por 20% a cambio de 250,000; eso no cabe en mi hoja de cálculo.",
+            "necesitaria": "Datos claros y medidos de margen bruto por pieza, costo de adquisición de clientes, flujo neto mensual y gastos para validar la valuación."
+          },
+          {
+            "tiburon_id": "tiburona_consumo",
+            "calificacion": 3,
+            "frase_clave": "El cliente no tiene datos claros de margen, reseñas ni reordenes, y no hay estrategia para posicionar la marca o empaque visible. Piden 250 mil por 20 % sin ceder más. Necesito un mejor control para proteger el canal y la marca.",
+            "necesitaria": "Información precisa sobre feedback del cliente final, reordenes, estrategia de posicionamiento visual y control claro para proteger la marca."
+          },
+          {
+            "tiburon_id": "tiburon_negociador",
+            "calificacion": 2,
+            "frase_clave": "No me dices margen ni porcentaje para control; la valuación implícita es 1,250,000 por 20%. Sin control claro ni datos financieros, así no hay trato.",
+            "necesitaria": "Claridad en porcentaje dispuesto a ceder para control y aceleración, además de datos financieros para evaluar la valuación y riesgos."
+          }
+        ],
+        "fortalezas": [
+          "Producto biodegradable con resistencia al calor y costo 15% menor que cartón compostable.",
+          "Validación inicial con alianzas en 10 restaurantes y cartas de intención de 2 cadenas regionales.",
+          "Equipo con experiencia en manufactura de empaques y dedicación de tiempo completo."
+        ],
+        "alertas": [
+          "Falta de datos financieros clave: margen bruto, costos de adquisición, flujo y gastos mensuales.",
+          "Ausencia de métricas de feedback, reordenes y percepción real del cliente final.",
+          "Incertidumbre sobre porcentaje a ceder para control y aceleración de producción y distribución."
+        ],
+        "preguntas_sin_responder": [
+          "¿Cuál es el margen bruto exacto por contenedor y el costo de adquisición de clientes restaurante?",
+          "¿Cuál es el flujo neto mensual actual y cuánto se necesita para cubrir costos fijos y variables?",
+          "¿Qué porcentaje estás dispuesto a ceder para que un inversionista tenga control y pueda acelerar certificaciones y distribución?",
+          "¿Qué feedback específico han recibido de los clientes finales y qué datos hay de reordenes o reseñas?",
+          "¿Cómo garantizan que el canal y el consumidor reconozcan y prefieran su producto biodegradable?"
+        ],
+        "siguientes_pasos": [
+          "Medir y documentar márgenes brutos, costos de adquisición de clientes, flujo neto y gastos mensuales para presentar datos financieros claros.",
+          "Recolectar y analizar feedback específico de clientes y consumidores finales, incluyendo reseñas y datos de reordenes.",
+          "Definir claramente el porcentaje de participación a ceder para un inversionista que aporte control y acelere producción y distribución, y establecer condiciones claras para ello."
+        ],
+        "resultado": "TRATO",
+        "condiciones": {
+          "monto_mxn": 250000.0,
+          "porcentaje": 30.0,
+          "origen": "tiburona_consumo"
+        },
+        "valuacion_mxn": 1250000.0,
+        "votos_primera_votacion": {
+          "tiburon_financiero": "salir",
+          "tiburona_consumo": "contraoferta",
+          "tiburon_negociador": "contraoferta"
+        },
+        "criterios_no_evaluados": [
+          {
+            "tiburon_id": "tiburon_estratega",
+            "nombre": "Tiburón estratega",
+            "criterio": "tamaño de mercado, competencia y ventaja defendible"
+          },
+          {
+            "tiburon_id": "tiburon_tecnologico",
+            "nombre": "Tiburón tecnológico",
+            "criterio": "innovación, tecnología y propiedad intelectual"
+          },
+          {
+            "tiburon_id": "tiburon_mentor",
+            "nombre": "Tiburón mentor",
+            "criterio": "equipo, compromiso y honestidad del fundador"
+          }
+        ],
+        "aviso": "Simulación educativa; no es asesoría financiera."
+      }
+    }
+  ],
+  "metricas": {
+    "llamadas_modelo": 25,
+    "segundos_modelo": 30.9,
+    "segundos_total": 28.2,
+    "rondas_preguntas": 3,
+    "n_eventos": 29,
+    "eventos_en_orden": true,
+    "preguntas": 9,
+    "replicas": 3,
+    "replicas_con_postura": 3,
+    "replicas_mencionan_otro_tiburon": 3,
+    "preguntas_mencionan_criterio": 9,
+    "preguntas_citan_dato": 8,
+    "votos": 3,
+    "justificaciones_mencionan_criterio": 3,
+    "justificaciones_con_dato": 3,
+    "votos_publicados_juntos": true,
+    "hubo_negociacion": false,
+    "modo": "autopiloto",
+    "ayuda": false,
+    "sugerencias": 0,
+    "resultado": "TRATO",
+    "terminada": true
+  }
+}

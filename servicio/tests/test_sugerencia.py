@@ -8,6 +8,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from neuralhub import api
+from neuralhub import esquemas as E
 from neuralhub.llm import LLM
 from neuralhub.sesiones import Sesion
 
@@ -60,7 +61,10 @@ def test_recomendar_y_mejorar_son_independientes_y_tienen_tope():
 
     def falso(esquema, sis, usr):
         r = original(esquema, sis, usr)
-        r.texto = next(textos)
+        if hasattr(r, "texto"):
+            r.texto = next(textos)
+        else:
+            r.oraciones = [E.Oracion(texto=next(textos), tipo="no_se")]
         return r
 
     llm.estructurado = falso

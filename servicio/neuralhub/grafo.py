@@ -18,6 +18,7 @@ from langgraph.types import interrupt
 from . import esquemas as E
 from . import panel as P
 from . import regla
+from .fundamentar import revisar
 from .pitch import Pitch, ficha, mxn, valuacion_mxn, discurso
 from .tiburones import TIBURONES, pila, presentacion_corta
 
@@ -157,6 +158,35 @@ def sistema_emprendedor() -> str:
             "responde que aún no lo sabes y qué harías para averiguarlo. Máximo 70 palabras por respuesta.")
 
 
+SISTEMA_FUNDADO = (
+    "Eres el fundador que presenta su negocio ante un panel de inversionistas. Respondes en español de México, con seguridad, "
+    "pero SOLO con lo que está escrito en tu ficha. No inventes cifras, fechas, clientes, alianzas, asesores, pruebas, pilotos, "
+    "patentes, roles del equipo ni resultados, y no prometas planes, plazos ni porcentajes que la ficha no mencione (el uso de "
+    "los fondos de tu ficha sí es un plan válido). Tampoco calcules indicadores que la ficha no trae (costo de adquisición, "
+    "flujo, margen neto, retención). Si te preguntan algo que la ficha no contesta, reconócelo («aún no lo tengo medido») y di "
+    "con qué datos que ya tienes lo averiguarías, sin comprometer cifras ni fechas. Habla como el fundador: nunca digas «la ficha», "
+    "«según mi ficha» ni «no se menciona». Entrega la respuesta dividida en 2 a 4 "
+    "oraciones, cada una con su tipo; en las que afirmen un hecho del negocio copia en `cita` el fragmento LITERAL de la ficha "
+    "que lo respalda. Máximo 70 palabras en total.")
+
+
+def generar_fundada(llm, pitch, conversacion: str, tiburon_id: str, pregunta_texto: str):
+    """Respuesta del agente empresario verificada contra la ficha. Es 1 llamada al modelo; la verificación es código.
+
+    Devuelve (texto, descartadas): las oraciones que no se pudieron comprobar se quitan (ver `fundamentar.revisar`).
+    """
+    f = ficha(pitch)
+    salida = llm.estructurado(E.RespuestaFundada, SISTEMA_FUNDADO, (
+        f"TU FICHA:\n{f}\n\nCONVERSACIÓN:\n{conversacion}\n\n"
+        f"El {nombre(tiburon_id)} te acaba de preguntar: \"{pregunta_texto}\"\nResponde solo esa pregunta."))
+    texto, descartadas = revisar(salida.oraciones, f, pregunta_texto)
+    return texto[:MAX_CHARS_RESPUESTA], descartadas
+
+
+def responder_fundado(llm, pitch, conversacion: str, tiburon_id: str, pregunta_texto: str) -> str:
+    return generar_fundada(llm, pitch, conversacion, tiburon_id, pregunta_texto)[0]
+
+
 SISTEMA_EDITOR = (
     "Eres un editor de estilo en español de México. Un emprendedor te da el texto con el que va a contestar en voz alta. "
     "Devuelves ESE MISMO texto, mejor escrito. Reglas estrictas: 1) conserva todas sus ideas, datos, cifras, nombres y "
@@ -191,12 +221,7 @@ def sugerir_respuesta(llm, pitch: dict, eventos: list, tiburon_id: str, borrador
     p = Pitch(**pitch)
     conversacion = "\n".join(f"[R{e['ronda']}] {nombre(e['emisor'])} ({e['tipo']}): {e['texto']}"
                               for e in eventos if e["tipo"] in TIPOS_CONVERSACION) or "(todavía no hay conversación)"
-    salida = llm.estructurado(E.Sugerencia, sistema_emprendedor(), (
-        f"TU FICHA:\n{ficha(p)}\n\nCONVERSACIÓN:\n{conversacion}\n\n"
-        f"El {nombre(tiburon_id)} te acaba de preguntar: \"{pregunta['texto']}\"\n"
-        "Sugiere UNA respuesta breve y convincente que el emprendedor pueda decir tal cual o ajustar. "
-        "Usa solo los datos de tu ficha; si el dato no está, reconócelo y di cómo lo obtendrías."))
-    return salida.texto.strip()[:MAX_CHARS_RESPUESTA]
+    return responder_fundado(llm, p, conversacion, tiburon_id, pregunta["texto"])
 
 
 def _cfg(config):
@@ -262,13 +287,7 @@ def construir_grafo(checkpointer=None):
             recibidas = guion["respuestas"][str(r)]
         else:
             pitch = Pitch(**estado["pitch"])
-            salida = llm.estructurado(E.Respuestas, sistema_emprendedor(), (
-                f"TU FICHA:\n{ficha(pitch)}\n\nCONVERSACIÓN:\n{hist_texto(estado)}\n\n"
-                f"Responde SOLO esta pregunta. En tiburon_id copia EXACTAMENTE el id que está entre corchetes:\n[{t}] {pregunta}"))
-            por_id = {x.tiburon_id: x.texto for x in salida.respuestas}
-            if t not in por_id and salida.respuestas:      # respaldo si el modelo cambió el id
-                por_id = {t: salida.respuestas[0].texto}
-            recibidas = por_id
+            recibidas = {t: responder_fundado(llm, pitch, hist_texto(estado), t, pregunta)}
         txt = str(recibidas.get(t) or "(sin respuesta)").strip()[:MAX_CHARS_RESPUESTA]
         ses.emit("RESPUESTA", "emprendedor", t, txt, r)
         return {"turno": turno + 1, "historial": [h(r, "RESPUESTA", "emprendedor", f"(a {nombre(t)}) {txt}")]}

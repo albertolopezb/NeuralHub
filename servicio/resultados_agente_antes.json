@@ -1,0 +1,1440 @@
+{
+  "resumen": {
+    "condicion": "antes",
+    "respuestas": 45,
+    "con_afirmaciones_sin_respaldo": 38,
+    "porcentaje_con_afirmaciones_sin_respaldo": 84.4,
+    "afirmaciones_sin_respaldo": 100,
+    "afirmaciones_totales": 170,
+    "con_cifras_sin_respaldo": 3,
+    "respuestas_donde_python_descarto_algo": 0,
+    "oraciones_descartadas": 0,
+    "reconocen_que_no_saben": 20,
+    "palabras_promedio": 50.0,
+    "llamadas_generacion": 45,
+    "llamadas_juez": 45
+  },
+  "resumen_juez_v1": {
+    "condicion": "antes",
+    "respuestas": 45,
+    "con_afirmaciones_sin_respaldo": 37,
+    "porcentaje_con_afirmaciones_sin_respaldo": 82.2,
+    "afirmaciones_sin_respaldo": 94,
+    "afirmaciones_totales": 176,
+    "con_cifras_sin_respaldo": 3,
+    "reconocen_que_no_saben": 20,
+    "palabras_promedio": 50.0,
+    "llamadas_generacion": 45,
+    "llamadas_juez": 45
+  },
+  "detalle": [
+    {
+      "pitch": "P1",
+      "n": 4,
+      "pregunta": "Soy Ramiro Cifuentes, tiburón financiero. Me dices $1,450,000 en ventas y 420 clientes recurrentes, ¿cuánto gastan en promedio para adquirir un cliente nuevo? Eso no lo veo en la ficha y es clave para calcular si la valuación de $5,000,000 me cierra o es puro tamal.",
+      "respuesta": "Aún no calculamos el gasto exacto en adquisición por cliente, pero estamos midiendo el impacto de nuestras campañas y convenios con oficinas para obtener ese dato. Con esos resultados podremos optimizar la inversión en marketing y validar la valuación con datos precisos.",
+      "palabras": 42,
+      "afirmaciones": [
+        {
+          "afirmacion": "No se ha calculado el gasto exacto en adquisición por cliente.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Están midiendo el impacto de sus campañas y convenios con oficinas para obtener el dato del gasto en adquisición por cliente.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean optimizar la inversión en marketing y validar la valuación con datos precisos una vez tengan los resultados de la medición.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "No se ha calculado el gasto exacto en adquisición por cliente.",
+        "Están midiendo el impacto de sus campañas y convenios con oficinas para obtener el dato del gasto en adquisición por cliente.",
+        "Planean optimizar la inversión en marketing y validar la valuación con datos precisos una vez tengan los resultados de la medición."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 6,
+      "pregunta": "Soy Coral Medina, tiburona de consumo. Me dices que la suscripción es de $480 con envío incluido, ¿qué porcentaje de tus 420 clientes recurrentes está en esa suscripción y cómo has medido si el cliente prefiere ese canal versus el pedido suelto?",
+      "respuesta": "Actualmente no tenemos el porcentaje exacto de clientes en suscripción versus pedido suelto. Para medir la preferencia, analizamos hábitos de compra y feedback directo. Planeamos implementar un sistema de seguimiento más detallado para optimizar nuestra oferta y campañas de suscripción.",
+      "palabras": 40,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente no tenemos el porcentaje exacto de clientes en suscripción versus pedido suelto.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Para medir la preferencia, analizamos hábitos de compra y feedback directo.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos implementar un sistema de seguimiento más detallado para optimizar nuestra oferta y campañas de suscripción.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Actualmente no tenemos el porcentaje exacto de clientes en suscripción versus pedido suelto.",
+        "Para medir la preferencia, analizamos hábitos de compra y feedback directo.",
+        "Planeamos implementar un sistema de seguimiento más detallado para optimizar nuestra oferta y campañas de suscripción."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 8,
+      "pregunta": "Soy Bruno Garza, tiburón negociador. Con base en la valuación de $5,000,000 y tu pedido de $600,000 por 12 %, ¿qué porcentaje estás dispuesto a ceder si adelanto $600,000 pero exijo control en decisiones clave durante 2 años?",
+      "respuesta": "Entiendo la importancia de un socio estratégico con control en decisiones clave. Estoy dispuesto a considerar ceder un porcentaje ligeramente mayor al 12 %, siempre que garantice la alineación con nuestra visión y crecimiento. Para definirlo con precisión, revisaría cómo impactaría en la gobernanza y valor para todos los accionistas.",
+      "palabras": 50,
+      "afirmaciones": [
+        {
+          "afirmacion": "El fundador está dispuesto a considerar ceder un porcentaje ligeramente mayor al 12 % a cambio de control en decisiones clave durante 2 años.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "La cesión del porcentaje dependerá de la garantía de alineación con la visión y crecimiento de la empresa.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El fundador revisaría cómo impactaría la cesión en la gobernanza y valor para todos los accionistas antes de definir el porcentaje exacto.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "El fundador está dispuesto a considerar ceder un porcentaje ligeramente mayor al 12 % a cambio de control en decisiones clave durante 2 años.",
+        "La cesión del porcentaje dependerá de la garantía de alineación con la visión y crecimiento de la empresa.",
+        "El fundador revisaría cómo impactaría la cesión en la gobernanza y valor para todos los accionistas antes de definir el porcentaje exacto."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 11,
+      "pregunta": "Si un cliente recibe tamales que ya no están calientes por un retraso en la entrega en esos 40 minutos prometidos, ¿cómo afecta eso la percepción de la marca y qué haces para evitar que no vuelva a comprar en tu canal?",
+      "respuesta": "Sabemos que la temperatura es clave para la experiencia. Usamos bolsas térmicas y rastreo en tiempo real para garantizar entrega en 40 minutos. Si hay retrasos, contactamos al cliente y ofrecemos compensación para cuidar la lealtad. Para mejorar, revisamos reportes de entrega y feedback directo; así aseguramos que no afecte la percepción ni la repetición.",
+      "palabras": 55,
+      "afirmaciones": [
+        {
+          "afirmacion": "Usan bolsas térmicas para mantener la temperatura de los tamales durante la entrega.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Utilizan rastreo en tiempo real para garantizar la entrega en 40 minutos.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Si hay retrasos en la entrega, contactan al cliente y ofrecen compensación para cuidar la lealtad.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Revisan reportes de entrega y feedback directo para mejorar el servicio y evitar que la percepción negativa afecte la repetición de compra.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Si hay retrasos en la entrega, contactan al cliente y ofrecen compensación para cuidar la lealtad.",
+        "Revisan reportes de entrega y feedback directo para mejorar el servicio y evitar que la percepción negativa afecte la repetición de compra."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 13,
+      "pregunta": "El pitch dice que buscan $600,000 por 12 %, valuación $5,000,000. Si un socio quiere control en decisiones clave por 2 años, ¿qué porcentaje más estás dispuesto a ceder para cerrar trato ya? No me dices límite exacto.",
+      "respuesta": "Entiendo la importancia del control para ustedes. Podemos ceder hasta un 3 % adicional, llegando a un máximo del 15 % por los $600,000 MXN, siempre que el inversionista aporte valor estratégico, especialmente en distribución. Así aseguramos un compromiso sólido que impulse nuestro crecimiento.",
+      "palabras": 44,
+      "afirmaciones": [
+        {
+          "afirmacion": "El fundador afirma que pueden ceder hasta un 3 % adicional de la empresa, llegando a un máximo del 15 % por $600,000 MXN.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El fundador condiciona la cesión adicional a que el inversionista aporte valor estratégico, especialmente en distribución.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 15,
+      "pregunta": "Si un repartidor falla y se pierde un pedido de $210, ¿cómo afecta eso tu margen del 46 % y el flujo mensual de $85,000 en gastos? Dame cifras claras, que eso no cabe en mi hoja de cálculo.",
+      "respuesta": "Un pedido perdido de $210 impacta directamente en la venta, pero al ser un gasto fijo mensual de $85,000 y margen bruto del 46 %, el efecto en el margen y flujo es limitado si mantenemos control en logística. Para precisión, analizaríamos costos variables por pedido y ajustaríamos rutas para minimizar pérdidas.",
+      "palabras": 52,
+      "afirmaciones": [
+        {
+          "afirmacion": "Un pedido perdido de $210 impacta directamente en la venta.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El gasto mensual es fijo en $85,000 MXN.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El margen bruto es del 46 %.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El efecto en el margen y flujo es limitado si se mantiene control en logística.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Para precisión, se analizarían costos variables por pedido y se ajustarían rutas para minimizar pérdidas.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "El efecto en el margen y flujo es limitado si se mantiene control en logística.",
+        "Para precisión, se analizarían costos variables por pedido y se ajustarían rutas para minimizar pérdidas."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 18,
+      "pregunta": "Me dices que con $600,000 pides 12 % valuado en $5,000,000 y que no ceden más de 18 %. ¿Qué porcentaje exacto me das si exijo control total y salida en 3 años? Al grano.",
+      "respuesta": "Para un control total y salida en 3 años, no podemos ceder más del 18 %, pues necesitamos mantener control operativo y de recetas. Sin embargo, estamos abiertos a negociar dentro de ese margen si aportas valor estratégico y distribución para acelerar crecimiento.",
+      "palabras": 43,
+      "afirmaciones": [
+        {
+          "afirmacion": "No pueden ceder más del 18 % de la empresa para mantener control operativo y de recetas.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Están abiertos a negociar dentro del margen del 18 % si el inversionista aporta valor estratégico y distribución para acelerar crecimiento.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 20,
+      "pregunta": "Me dices 420 clientes recurrentes y margen 46 %, pero no veo cuánto del gasto mensual $85,000 es variable y cuánto fijo; ¿qué parte afecta directo el margen y cuánto incrementará con la segunda cocina?",
+      "respuesta": "El gasto mensual de $85,000 MXN incluye costos fijos y variables, pero aún no hemos desglosado cuánto es cada uno. Para la segunda cocina, estimamos un incremento en variable por producción y logística. Obtendremos esos datos precisos al analizar nuestros costos operativos actuales y proyectar con la nueva cocina, para ajustar márgenes y gastos con claridad.",
+      "palabras": 56,
+      "afirmaciones": [
+        {
+          "afirmacion": "El gasto mensual de $85,000 MXN incluye costos fijos y variables.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Para la segunda cocina, estiman un incremento en costos variables por producción y logística.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Aún no han desglosado cuánto del gasto mensual es fijo y cuánto variable.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Obtendrán datos precisos al analizar costos operativos actuales y proyectar con la nueva cocina para ajustar márgenes y gastos.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Para la segunda cocina, estiman un incremento en costos variables por producción y logística.",
+        "Aún no han desglosado cuánto del gasto mensual es fijo y cuánto variable.",
+        "Obtendrán datos precisos al analizar costos operativos actuales y proyectar con la nueva cocina para ajustar márgenes y gastos."
+      ],
+      "cifras_sin_respaldo": [
+        "uno"
+      ],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P1",
+      "n": 22,
+      "pregunta": "En el pitch dices que la marca ya se reconoce en 3 colonias, pero no me dices qué dicen las reseñas o comentarios del cliente sobre el empaque y la experiencia del canal, ¿cómo sabes que vuelven a comprar por eso y no solo por la receta?",
+      "respuesta": "Hemos recibido comentarios positivos sobre la entrega puntual y la bolsa térmica, que mantiene los tamales calientes, lo que valoran mucho. Para profundizar, planeamos implementar encuestas de satisfacción para separar la preferencia por receta versus experiencia y empaque, y así optimizar ambos aspectos.",
+      "palabras": 43,
+      "afirmaciones": [
+        {
+          "afirmacion": "Hemos recibido comentarios positivos sobre la entrega puntual.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Hemos recibido comentarios positivos sobre la bolsa térmica que mantiene los tamales calientes.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Los clientes valoran mucho la entrega puntual y la bolsa térmica.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos implementar encuestas de satisfacción para separar la preferencia por receta versus experiencia y empaque.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Hemos recibido comentarios positivos sobre la entrega puntual.",
+        "Hemos recibido comentarios positivos sobre la bolsa térmica que mantiene los tamales calientes.",
+        "Los clientes valoran mucho la entrega puntual y la bolsa térmica.",
+        "Planeamos implementar encuestas de satisfacción para separar la preferencia por receta versus experiencia y empaque."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 4,
+      "pregunta": "Soy Ramiro Cifuentes, tiburón financiero. Me dices 140 clientes pagando y un gasto mensual de $140,000, pero no me dices cuánto gastan en promedio para captar un cliente nuevo. ¿Cuál es el costo exacto de adquisición por cliente?",
+      "respuesta": "Aún no hemos calculado el costo exacto de adquisición por cliente. Para obtenerlo, analizaríamos los gastos de marketing y ventas específicos para cada período y dividiríamos entre los nuevos clientes adquiridos. Planeamos implementar un sistema de seguimiento detallado para medirlo con precisión y optimizar nuestra inversión en captación.",
+      "palabras": 48,
+      "afirmaciones": [],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 6,
+      "pregunta": "Soy Estela Marín, tiburón estratega. Me dices 140 clientes y $1,100,000 MXN en ventas, pero no veo claro qué tan defendible es tu ventaja frente a competidores grandes y genéricos. ¿Qué barreras tienes para escalar y defender tu nicho en 5 años?",
+      "respuesta": "Nuestra ventaja está en la rápida configuración en 10 minutos, integración con WhatsApp y facturación mexicana, y en reducir ausencias de 30 % a 12 %. Competidores grandes no adaptan tan bien al mercado local. Para defendernos, fortaleceremos integraciones con laboratorios y mejoraremos nuestro equipo de ventas para crecer rápido. Seguiremos validando con clientes para ajustar y mantenernos relevantes.",
+      "palabras": 59,
+      "afirmaciones": [
+        {
+          "afirmacion": "La configuración del software se realiza en 10 minutos.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El software integra WhatsApp y facturación mexicana.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El software reduce las ausencias de 30 % a 12 % en clientes actuales.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Los competidores grandes no adaptan tan bien al mercado local.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Para defenderse, fortalecerán integraciones con laboratorios.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Para defenderse, mejorarán su equipo de ventas para crecer rápido.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Seguirán validando con clientes para ajustar y mantenerse relevantes.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Los competidores grandes no adaptan tan bien al mercado local.",
+        "Seguirán validando con clientes para ajustar y mantenerse relevantes."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 8,
+      "pregunta": "Soy Teo Navarro, tiburón tecnológico. Me dices que tu software reduce ausencias de 30 % a 12 % y se configura en 10 minutos, pero no mencionas si tienen algún algoritmo propio o patente que haga esto único. ¿Qué innovación tecnológica protege tu ventaja?",
+      "respuesta": "Actualmente no contamos con una patente o algoritmo propio registrado. Nuestra ventaja está en la rápida configuración, integración con WhatsApp y adaptación al mercado mexicano. Para fortalecer nuestra ventaja tecnológica, planeamos desarrollar y proteger innovaciones específicas basadas en análisis de datos de ausencias y comportamiento de pacientes.",
+      "palabras": 47,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente no cuentan con una patente o algoritmo propio registrado.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Su ventaja está en la rápida configuración, integración con WhatsApp y adaptación al mercado mexicano.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean desarrollar y proteger innovaciones específicas basadas en análisis de datos de ausencias y comportamiento de pacientes para fortalecer su ventaja tecnológica.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 11,
+      "pregunta": "Con 140 clientes y competencia grande, ¿qué harían si un competidor con más recursos baja su precio o integra WhatsApp igual para robarles mercado y frenar su escalamiento?",
+      "respuesta": "Nuestro diferencial es que estamos hechos para México, con configuración rápida y funciones específicas como facturación y confirmación efectiva que bajan ausencias a 12%. Si un competidor baja precio o integra WhatsApp, fortaleceremos integraciones con laboratorios y marketing digital para fidelizar clientes. Además, planeamos mejorar nuestro producto con base en feedback para mantener ventaja competitiva.",
+      "palabras": 55,
+      "afirmaciones": [
+        {
+          "afirmacion": "El software está hecho para México, con configuración rápida y funciones específicas como facturación y confirmación efectiva que bajan ausencias a 12%.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Si un competidor baja precio o integra WhatsApp, fortalecerán integraciones con laboratorios y marketing digital para fidelizar clientes.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean mejorar el producto con base en feedback para mantener ventaja competitiva.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean mejorar el producto con base en feedback para mantener ventaja competitiva."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 13,
+      "pregunta": "Su software usa un modelo para predecir ausencias, pero ¿qué pasa si WhatsApp cambia su API o limita mensajes? ¿Cómo protegerían esa integración crítica sin que su algoritmo deje de funcionar?",
+      "respuesta": "Somos conscientes de esta dependencia y por ello estamos explorando integraciones alternativas y canales adicionales de comunicación para no depender exclusivamente de WhatsApp. Además, nuestro algoritmo puede adaptarse a otros medios de envío de recordatorios, asegurando que la funcionalidad clave de reducción de ausencias se mantenga incluso si hay cambios en la API de WhatsApp.",
+      "palabras": 55,
+      "afirmaciones": [
+        {
+          "afirmacion": "Están explorando integraciones alternativas y canales adicionales de comunicación para no depender exclusivamente de WhatsApp.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Su algoritmo puede adaptarse a otros medios de envío de recordatorios.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "La funcionalidad clave de reducción de ausencias se mantendrá incluso si hay cambios en la API de WhatsApp.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Están explorando integraciones alternativas y canales adicionales de comunicación para no depender exclusivamente de WhatsApp.",
+        "Su algoritmo puede adaptarse a otros medios de envío de recordatorios.",
+        "La funcionalidad clave de reducción de ausencias se mantendrá incluso si hay cambios en la API de WhatsApp."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 15,
+      "pregunta": "Si un cliente grande con varios médicos paga $2,400 al mes y se va sin aviso, ¿cuánto les cuesta perder ese ingreso en margen y gasto fijo? ¿Y cómo lo reflejan en su flujo mensual sin esa venta?",
+      "respuesta": "Perder un cliente grande de $2,400 al mes reduce nuestro ingreso bruto en ese monto, con un margen bruto del 78 %, lo que implica una pérdida directa en margen. Nuestro gasto fijo mensual de $140,000 no disminuye por esa baja inmediata, afectando flujo. Para mitigar, buscamos retener clientes con seguimiento y mejoras continuas. Mediremos impacto real en flujo para ajustar estrategias.",
+      "palabras": 62,
+      "afirmaciones": [
+        {
+          "afirmacion": "Un cliente grande paga $2,400 MXN al mes.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El margen bruto es del 78%.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El gasto fijo mensual es de $140,000 MXN y no disminuye inmediatamente si se pierde un cliente.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Perder un cliente grande reduce el ingreso bruto en $2,400 MXN y afecta el margen bruto y el flujo de caja.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Para mitigar la pérdida de clientes, se busca retenerlos con seguimiento y mejoras continuas.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Se medirá el impacto real en flujo para ajustar estrategias.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Para mitigar la pérdida de clientes, se busca retenerlos con seguimiento y mejoras continuas.",
+        "Se medirá el impacto real en flujo para ajustar estrategias."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 18,
+      "pregunta": "Me dices que el algoritmo predice ausencias y que el código está en repositorio privado, pero no tienen patente ni protección formal. ¿Han considerado registrar propiedad intelectual para blindar su ventaja tecnológica?",
+      "respuesta": "Por ahora no tenemos patente ni registro formal, pero entendemos la importancia. Estamos evaluando cómo proteger nuestro algoritmo y código, y consultaremos con expertos en propiedad intelectual para explorar opciones que blinden nuestra ventaja tecnológica.",
+      "palabras": 35,
+      "afirmaciones": [
+        {
+          "afirmacion": "No tienen patente ni registro formal de propiedad intelectual.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Están evaluando cómo proteger su algoritmo y código.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Consultarán con expertos en propiedad intelectual para explorar opciones que blinden su ventaja tecnológica.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Están evaluando cómo proteger su algoritmo y código.",
+        "Consultarán con expertos en propiedad intelectual para explorar opciones que blinden su ventaja tecnológica."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 20,
+      "pregunta": "Si dicen que el ingreso mensual recurrente es $125,000 y crece 9 % al mes, ¿qué porcentaje de ese ingreso cubre los $140,000 de gasto fijo mensual? ¿Cómo esperan que ese flujo positivo se mantenga con esos números?",
+      "respuesta": "Actualmente, el ingreso recurrente mensual de $125,000 cubre aproximadamente el 89 % del gasto fijo de $140,000. Aunque aún no es flujo positivo, con la tasa de crecimiento del 9 % mensual y la inversión en ventas y marketing planeada, esperamos superar el punto de equilibrio en pocos meses. Seguiremos monitoreando y ajustando gastos para mantener la rentabilidad.",
+      "palabras": 58,
+      "afirmaciones": [
+        {
+          "afirmacion": "El ingreso recurrente mensual actual es de $125,000 MXN.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El gasto fijo mensual es de $140,000 MXN.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El ingreso recurrente mensual cubre aproximadamente el 89 % del gasto fijo mensual.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "La tasa de crecimiento mensual del ingreso es del 9 %.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Hay un plan de inversión en ventas y marketing para superar el punto de equilibrio en pocos meses.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Se monitorearán y ajustarán gastos para mantener la rentabilidad.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "El ingreso recurrente mensual cubre aproximadamente el 89 % del gasto fijo mensual.",
+        "Hay un plan de inversión en ventas y marketing para superar el punto de equilibrio en pocos meses.",
+        "Se monitorearán y ajustarán gastos para mantener la rentabilidad."
+      ],
+      "cifras_sin_respaldo": [
+        "89"
+      ],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P2",
+      "n": 22,
+      "pregunta": "Con solo 140 clientes y 0.15% del mercado, y sin barreras formales, ¿qué estrategia concreta tienen para defender su nicho frente a grandes jugadores que podrían escalar rápido con precios agresivos y marketing?",
+      "respuesta": "Nuestra estrategia es enfocarnos en la personalización para México, como integración nativa con WhatsApp y facturación local, que los grandes no tienen. Además, nuestro algoritmo reduce ausencias significativamente, y acumulamos datos únicos que mejoran el servicio. Con el capital buscamos fortalecer ventas y marketing digital para escalar antes que competidores grandes puedan adaptarse a este nicho.",
+      "palabras": 56,
+      "afirmaciones": [
+        {
+          "afirmacion": "La estrategia del negocio es enfocarse en la personalización para México, incluyendo integración nativa con WhatsApp y facturación local.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El algoritmo del software reduce ausencias significativamente.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Acumulan datos únicos que mejoran el servicio.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Con el capital solicitado buscan fortalecer ventas y marketing digital para escalar antes que competidores grandes puedan adaptarse al nicho.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 4,
+      "pregunta": "Soy Ramiro Cifuentes, tiburón financiero. Me dices precio promedio de $1,400 por prenda, pero no me dices margen bruto ni costo de adquisición de cliente. ¿Cuánto te cuesta hacer y vender cada prenda, y cuánto gastas en promedio para captar una clienta?",
+      "respuesta": "Gracias por la pregunta, Ramiro. Aún no tenemos datos precisos sobre el costo de producción por prenda ni el gasto en adquisición de clientes, pues estamos en etapa de primeras ventas. Para obtenerlos, planeamos analizar costos detallados de fabricación con las cooperativas y medir nuestras campañas de publicidad digital para calcular el costo por cliente. Así optimizaremos márgenes y estrategias de marketing.",
+      "palabras": 62,
+      "afirmaciones": [
+        {
+          "afirmacion": "ModaRaíz está en etapa de primeras ventas.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 6,
+      "pregunta": "Soy Coral Medina, tiburona de consumo. Me dices que vendes en línea y pop-ups, pero no me dices cómo el cliente conoce y confía en la marca; ¿qué canales usas para que la gente quiera comprar y volver a comprar ModaRaíz?",
+      "respuesta": "Actualmente, estamos construyendo presencia en redes sociales y colaborando con las cooperativas artesanales para contar la historia auténtica detrás de cada prenda. Esto genera confianza y conexión emocional. Para conocer mejor qué canales funcionan para fidelizar, planeamos hacer encuestas y analizar datos de ventas y comportamiento de clientes en línea y en pop-ups.",
+      "palabras": 53,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente, ModaRaíz está construyendo presencia en redes sociales.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "ModaRaíz colabora con las cooperativas artesanales para contar la historia auténtica detrás de cada prenda.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Esta colaboración genera confianza y conexión emocional con los clientes.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "ModaRaíz planea hacer encuestas para conocer qué canales funcionan para fidelizar clientes.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "ModaRaíz planea analizar datos de ventas y comportamiento de clientes en línea y en pop-ups para mejorar la fidelización.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Actualmente, ModaRaíz está construyendo presencia en redes sociales.",
+        "Esta colaboración genera confianza y conexión emocional con los clientes.",
+        "ModaRaíz planea hacer encuestas para conocer qué canales funcionan para fidelizar clientes.",
+        "ModaRaíz planea analizar datos de ventas y comportamiento de clientes en línea y en pop-ups para mejorar la fidelización."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 8,
+      "pregunta": "Soy Aurelio Paredes, tiburón mentor. Me dices que son dos fundadoras con experiencia en diseño y en cooperativas, pero no me dices cómo se reparten responsabilidades y si están listas para escalar sin perder la relación honesta con las artesanas. ¿Cómo lo ven tú y tu equipo?",
+      "respuesta": "Somos dos fundadoras con roles claros: una se encarga del diseño y la otra de la relación directa con las cooperativas. Nuestra experiencia previa nos da confianza para escalar sin perder la honestidad con las artesanas. Estamos comprometidas a mantener esa conexión cercana mientras crecemos, adaptando procesos para preservar la integridad y beneficios para ellas.",
+      "palabras": 55,
+      "afirmaciones": [
+        {
+          "afirmacion": "Somos dos fundadoras con roles claros: una se encarga del diseño y la otra de la relación directa con las cooperativas.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Nuestra experiencia previa nos da confianza para escalar sin perder la honestidad con las artesanas.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Estamos comprometidas a mantener esa conexión cercana mientras crecemos, adaptando procesos para preservar la integridad y beneficios para ellas.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Nuestra experiencia previa nos da confianza para escalar sin perder la honestidad con las artesanas.",
+        "Estamos comprometidas a mantener esa conexión cercana mientras crecemos, adaptando procesos para preservar la integridad y beneficios para ellas."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 11,
+      "pregunta": "Si en Instagram alguien reclama que su prenda llegó con bordados dañados, ¿cómo responde la marca para cuidar la confianza del cliente y asegurar que vuelva a comprar en tu canal en línea?",
+      "respuesta": "Primero, ofrecemos una disculpa inmediata y solicitamos fotos para entender el daño. Luego, enviamos una prenda nueva o hacemos devolución, siempre priorizando la satisfacción. Además, reforzamos la comunicación para que conozcan la historia y valor de cada pieza, fortaleciendo la confianza y fomentando la recompra. Estamos abiertos a mejorar procesos para evitar estos casos.",
+      "palabras": 54,
+      "afirmaciones": [
+        {
+          "afirmacion": "La marca ofrece una disculpa inmediata cuando un cliente reclama un daño en la prenda.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Solicitan fotos para entender el daño en la prenda reclamada.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Envían una prenda nueva o hacen devolución para resolver el problema, priorizando la satisfacción del cliente.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Refuerzan la comunicación para que los clientes conozcan la historia y valor de cada pieza, con el fin de fortalecer la confianza y fomentar la recompra.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Están abiertos a mejorar procesos para evitar casos de prendas dañadas.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "La marca ofrece una disculpa inmediata cuando un cliente reclama un daño en la prenda.",
+        "Solicitan fotos para entender el daño en la prenda reclamada.",
+        "Envían una prenda nueva o hacen devolución para resolver el problema, priorizando la satisfacción del cliente.",
+        "Refuerzan la comunicación para que los clientes conozcan la historia y valor de cada pieza, con el fin de fortalecer la confianza y fomentar la recompra.",
+        "Están abiertos a mejorar procesos para evitar casos de prendas dañadas."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 13,
+      "pregunta": "Me dices que parte del precio va directo a las cooperativas, pero si una artesana se pasa de lista y entrega bordados que no cumplen calidad, ¿cómo lo detectas y qué hacen tú y tu equipo para mantener la honestidad y compromiso con ellas?",
+      "respuesta": "Contamos con una relación directa y de confianza con las cooperativas, gracias a la experiencia de una fundadora trabajando con ellas. Para detectar bordados fuera de calidad, revisamos cada pieza antes de la venta y mantenemos diálogo constante con las artesanas para asegurar compromiso y honestidad. Aún estamos afinando procesos formales de control de calidad para garantizar la excelencia.",
+      "palabras": 59,
+      "afirmaciones": [
+        {
+          "afirmacion": "Contamos con una relación directa y de confianza con las cooperativas.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Una fundadora tiene experiencia trabajando con cooperativas.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Revisamos cada pieza antes de la venta para detectar bordados fuera de calidad.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Mantenemos diálogo constante con las artesanas para asegurar compromiso y honestidad.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Estamos afinando procesos formales de control de calidad para garantizar la excelencia.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Revisamos cada pieza antes de la venta para detectar bordados fuera de calidad.",
+        "Mantenemos diálogo constante con las artesanas para asegurar compromiso y honestidad.",
+        "Estamos afinando procesos formales de control de calidad para garantizar la excelencia."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 15,
+      "pregunta": "Con base en que no me diste margen bruto ni gasto mensual, si un pedido grande se daña y tienes que reponerlo sin cobro extra, ¿cómo impacta eso en tus márgenes y flujo? Dame números claros.",
+      "respuesta": "Actualmente no cuento con datos exactos de margen bruto ni gastos mensuales para cuantificar ese impacto. Para entenderlo mejor, planeo implementar un sistema contable detallado que me permita medir costos, márgenes y flujo, y así gestionar riesgos en reposiciones sin afectar la operación ni la relación con las cooperativas.",
+      "palabras": 49,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente no cuento con datos exactos de margen bruto ni gastos mensuales para cuantificar ese impacto.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planeo implementar un sistema contable detallado que me permita medir costos, márgenes y flujo.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El sistema contable ayudará a gestionar riesgos en reposiciones sin afectar la operación ni la relación con las cooperativas.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planeo implementar un sistema contable detallado que me permita medir costos, márgenes y flujo.",
+        "El sistema contable ayudará a gestionar riesgos en reposiciones sin afectar la operación ni la relación con las cooperativas."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 18,
+      "pregunta": "Me dices que algunas piezas se agotan pero no tienes datos formales de validación, ¿cómo sabes que tu equipo y tú están listos para enfrentar la presión real de escalar sin perder la calidad humana y compromiso con las artesanas?",
+      "respuesta": "Reconozco que aún no tenemos datos formales de validación, pero nuestra experiencia trabajando de tiempo completo y nuestra relación cercana con las cooperativas nos da confianza para mantener la calidad y el compromiso. Para estar listos, planeamos implementar controles de calidad y procesos claros que aseguren la honestidad y el pago justo a las artesanas mientras escalamos.",
+      "palabras": 57,
+      "afirmaciones": [
+        {
+          "afirmacion": "No tienen datos formales de validación de ventas o demanda.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El equipo trabaja de tiempo completo y tiene una relación cercana con las cooperativas.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean implementar controles de calidad y procesos claros para mantener la honestidad y el pago justo a las artesanas mientras escalan.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean implementar controles de calidad y procesos claros para mantener la honestidad y el pago justo a las artesanas mientras escalan."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 20,
+      "pregunta": "Me dices que vendieron unas 150 prendas sin contabilidad ni margen claro, ¿qué costo exacto tienen esas prendas y cuánto gastaron para captar esas 150 clientas? Sin eso, no cuadran los números ni la valuación.",
+      "respuesta": "Aún no tengo el costo exacto ni el gasto en captación por prenda porque no hemos llevado una contabilidad detallada. Para mejorar, implementaremos un sistema financiero para registrar costos y gastos desde ya, y así validar nuestro margen y ajustar la valuación con datos reales y confiables.",
+      "palabras": 47,
+      "afirmaciones": [
+        {
+          "afirmacion": "No tienen contabilidad detallada para conocer el costo exacto ni el gasto en captación por prenda.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean implementar un sistema financiero para registrar costos y gastos desde ahora.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Quieren validar el margen y ajustar la valuación con datos reales y confiables.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean implementar un sistema financiero para registrar costos y gastos desde ahora.",
+        "Quieren validar el margen y ajustar la valuación con datos reales y confiables."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P3",
+      "n": 22,
+      "pregunta": "Me dices que vendes por tienda en línea y pop-ups, pero no me dices cómo llega el cliente a Instagram ni qué la hace confiar para pagar $1,400 sin probar antes. ¿Qué historia o prueba le muestras para que compre y regrese?",
+      "respuesta": "Los clientes llegan a través de Instagram, donde compartimos la historia y origen de cada prenda, mostrando a las cooperativas artesanas que las bordaron. Aunque aún no tenemos datos formales de repetición, el vínculo con las artesanas y la transparencia en el proceso generan confianza para pagar $1,400 y valorar la calidad y diseño auténtico. Seguiremos mejorando pruebas sociales y testimonios.",
+      "palabras": 61,
+      "afirmaciones": [
+        {
+          "afirmacion": "Los clientes llegan a través de Instagram.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "En Instagram comparten la historia y origen de cada prenda, mostrando a las cooperativas artesanas que las bordaron.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Aún no tienen datos formales de repetición de compra.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El vínculo con las artesanas y la transparencia en el proceso generan confianza para pagar $1,400 y valorar la calidad y diseño auténtico.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean seguir mejorando pruebas sociales y testimonios.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "El vínculo con las artesanas y la transparencia en el proceso generan confianza para pagar $1,400 y valorar la calidad y diseño auténtico.",
+        "Planean seguir mejorando pruebas sociales y testimonios."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 4,
+      "pregunta": "Soy Aurelio Paredes, tiburón mentor. Me dices que solo hay un fundador y no me dices su experiencia ni dedicación. ¿Tú qué historia tienes con la educación y las matemáticas, y cómo estás comprometido a sacar adelante este TutorBot?",
+      "respuesta": "Soy fundador único y reconozco que aún no he detallado mi experiencia ni dedicación. Para responder con precisión, puedo compartir mi formación y compromiso en una próxima reunión, y cómo planeo dedicar tiempo completo a TutorBot para asegurar su éxito, basado en la validación positiva del piloto con estudiantes.",
+      "palabras": 49,
+      "afirmaciones": [
+        {
+          "afirmacion": "El fundador es único en el equipo.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "El fundador planea dedicar tiempo completo a TutorBot para asegurar su éxito.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El fundador reconoce que aún no ha detallado su experiencia ni dedicación.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El fundador basa su compromiso en la validación positiva del piloto con estudiantes.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "El fundador planea dedicar tiempo completo a TutorBot para asegurar su éxito.",
+        "El fundador reconoce que aún no ha detallado su experiencia ni dedicación.",
+        "El fundador basa su compromiso en la validación positiva del piloto con estudiantes."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 6,
+      "pregunta": "Soy Estela Marín, tiburón estratega. Me dices un piloto con 30 estudiantes, ¿qué porcentaje del mercado total de secundaria en México representaría para escalar y defender con suscripciones esa venta inicial?",
+      "respuesta": "Aún no conozco el porcentaje exacto que representan esos 30 estudiantes respecto al mercado total de secundaria en México. Para obtener ese dato, consultaría estadísticas oficiales de la SEP y el INEGI sobre la matrícula total de secundaria en México, y así dimensionar el potencial de escalabilidad de TutorBot con base en suscriptores activos.",
+      "palabras": 54,
+      "afirmaciones": [
+        {
+          "afirmacion": "El fundador es una sola persona que estudia ingeniería y trabaja en el proyecto en las tardes, tiempo parcial.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "No ha tenido socios ni equipo hasta ahora.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 8,
+      "pregunta": "Soy Teo Navarro, tiburón tecnológico. Veo que el prototipo tiene IA en WhatsApp, pero no me dices qué algoritmo usas ni si tienes pensado patentarlo para escalar sin que te copien. ¿Qué innovación tecnológica protege TutorBot?",
+      "respuesta": "Actualmente, no contamos con patente ni tecnología propietaria exclusiva; usamos algoritmos de IA estándar adaptados al temario de la SEP. Para protegernos, planeamos desarrollar y registrar innovaciones específicas conforme escalamos. Estamos explorando asesoría legal para patentar procesos clave y así mantener ventaja competitiva.",
+      "palabras": 43,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente, no cuentan con patente ni tecnología propietaria exclusiva.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Usan algoritmos de IA estándar adaptados al temario de la SEP.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean desarrollar y registrar innovaciones específicas conforme escalen.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Están explorando asesoría legal para patentar procesos clave y mantener ventaja competitiva.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Usan algoritmos de IA estándar adaptados al temario de la SEP.",
+        "Planean desarrollar y registrar innovaciones específicas conforme escalen.",
+        "Están explorando asesoría legal para patentar procesos clave y mantener ventaja competitiva."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 11,
+      "pregunta": "Pensemos tres jugadas adelante: si una app ya establecida como Khan Academy decide lanzar un chat por WhatsApp con contenido gratuito y adaptado al temario SEP, ¿cómo defenderías y escalarías TutorBot en ese mercado tan competido?",
+      "respuesta": "TutorBot se diferencia porque está diseñado para responder en el chat que los estudiantes ya usan y se adapta a su nivel específico con el temario SEP. Para defendernos, fortaleceremos esa personalización y presencia en escuelas mediante licencias, algo que Khan Academy no tiene aún. Además, planeamos alianzas con escuelas para integrar TutorBot como complemento oficial, asegurando escalabilidad y fidelidad.",
+      "palabras": 60,
+      "afirmaciones": [
+        {
+          "afirmacion": "TutorBot está diseñado para responder en el chat que los estudiantes ya usan.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "TutorBot se adapta al nivel específico del estudiante con el temario SEP.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "TutorBot planea fortalecer la personalización y presencia en escuelas mediante licencias.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Khan Academy no tiene presencia en escuelas mediante licencias.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "TutorBot planea alianzas con escuelas para integrar TutorBot como complemento oficial.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Estas alianzas asegurarán escalabilidad y fidelidad.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "TutorBot planea fortalecer la personalización y presencia en escuelas mediante licencias.",
+        "Khan Academy no tiene presencia en escuelas mediante licencias.",
+        "TutorBot planea alianzas con escuelas para integrar TutorBot como complemento oficial.",
+        "Estas alianzas asegurarán escalabilidad y fidelidad."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 13,
+      "pregunta": "Si un estudiante usa TutorBot para hacer trampa en tareas o exámenes, ¿cómo tu algoritmo detecta y previene ese abuso sin perder la personalización del prototipo?",
+      "respuesta": "Aún no tenemos un sistema para detectar trampas en TutorBot, pero planeamos incorporar análisis de patrones de uso y consultas repetitivas para identificar posibles abusos, sin afectar la personalización. Para ello, haremos pruebas con más escuelas y usuarios para ajustar el algoritmo y garantizar un aprendizaje honesto y adaptado.",
+      "palabras": 49,
+      "afirmaciones": [
+        {
+          "afirmacion": "Aún no tienen un sistema para detectar trampas en TutorBot.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean incorporar análisis de patrones de uso y consultas repetitivas para identificar posibles abusos.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean hacer pruebas con más escuelas y usuarios para ajustar el algoritmo y garantizar un aprendizaje honesto y adaptado.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Aún no tienen un sistema para detectar trampas en TutorBot.",
+        "Planean incorporar análisis de patrones de uso y consultas repetitivas para identificar posibles abusos.",
+        "Planean hacer pruebas con más escuelas y usuarios para ajustar el algoritmo y garantizar un aprendizaje honesto y adaptado."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 15,
+      "pregunta": "Me dices que tú solo trabajas tiempo parcial en TutorBot sin equipo ni experiencia clara en educación. Si en la escuela piloto hay un problema serio, como que no logran usar bien el bot o pierden confianza, ¿cómo tú y tu equipo —que no tienes— lo enfrentarían y resolverían rápido?",
+      "respuesta": "Actualmente trabajo solo y a tiempo parcial, por lo que para enfrentar problemas como esos planeo formar un equipo con expertos en educación y soporte técnico. Además, con más pruebas piloto en escuelas, recogeremos retroalimentación directa para mejorar la experiencia y confianza de los usuarios rápidamente.",
+      "palabras": 46,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente trabajo solo y a tiempo parcial en TutorBot.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planeo formar un equipo con expertos en educación y soporte técnico para enfrentar problemas.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeo realizar más pruebas piloto en escuelas para recoger retroalimentación directa y mejorar la experiencia y confianza de los usuarios rápidamente.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planeo formar un equipo con expertos en educación y soporte técnico para enfrentar problemas.",
+        "Planeo realizar más pruebas piloto en escuelas para recoger retroalimentación directa y mejorar la experiencia y confianza de los usuarios rápidamente."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 18,
+      "pregunta": "¿Cómo planeas escalar el algoritmo del prototipo para que soporte miles de usuarios simultáneos sin que los servidores y la IA se saturen, si no mencionas inversión en infraestructura ni optimización tecnológica?",
+      "respuesta": "Actualmente no he detallado la inversión en infraestructura ni optimización tecnológica. Con los fondos que pedimos, planeo destinar parte a mejorar servidores y pruebas para escalar el algoritmo. También buscaré asesoría técnica para optimizar el sistema y garantizar soporte para miles de usuarios simultáneos.",
+      "palabras": 44,
+      "afirmaciones": [
+        {
+          "afirmacion": "El fundador no ha detallado la inversión en infraestructura ni optimización tecnológica.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Con los fondos que pide, planea destinar parte a mejorar servidores y pruebas para escalar el algoritmo.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Buscará asesoría técnica para optimizar el sistema y garantizar soporte para miles de usuarios simultáneos.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Buscará asesoría técnica para optimizar el sistema y garantizar soporte para miles de usuarios simultáneos."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 20,
+      "pregunta": "Me dices que solo trabajas tiempo parcial y sin equipo, y que buscas mentoría. ¿Qué harás tú personalmente para demostrar compromiso total y atraer un equipo que te ayude a sacar TutorBot adelante?",
+      "respuesta": "Estoy comprometido a dedicar más tiempo completo al proyecto y buscar socios con experiencia en educación y tecnología. Además, usaré parte de la inversión para formar un equipo sólido y contratar expertos que ayuden a escalar y validar TutorBot en más escuelas, garantizando su éxito.",
+      "palabras": 45,
+      "afirmaciones": [
+        {
+          "afirmacion": "El fundador está comprometido a dedicar más tiempo completo al proyecto.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El fundador buscará socios con experiencia en educación y tecnología.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Usará parte de la inversión para formar un equipo sólido y contratar expertos.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El equipo ayudará a escalar y validar TutorBot en más escuelas.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "El objetivo es garantizar el éxito de TutorBot.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "El fundador está comprometido a dedicar más tiempo completo al proyecto.",
+        "El fundador buscará socios con experiencia en educación y tecnología.",
+        "Usará parte de la inversión para formar un equipo sólido y contratar expertos.",
+        "El equipo ayudará a escalar y validar TutorBot en más escuelas.",
+        "El objetivo es garantizar el éxito de TutorBot."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P4",
+      "n": 22,
+      "pregunta": "Dices que crecer rápido con escuelas es tu defensa, pero no mencionas alianzas ni contratos firmes con ellas. ¿Cómo planeas cerrar esas barreras de entrada para defender y escalar TutorBot ante competidores con recursos mayores?",
+      "respuesta": "Actualmente estoy enfocando esfuerzos en ampliar pilotos con más escuelas para validar el modelo y generar casos de éxito que faciliten alianzas formales. Además, usaré el piloto exitoso con 30 estudiantes como prueba de concepto para negociar licencias y contratos con escuelas, aprovechando la integración en WhatsApp y la adaptación al temario SEP como diferenciadores clave.",
+      "palabras": 56,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente estoy enfocando esfuerzos en ampliar pilotos con más escuelas para validar el modelo y generar casos de éxito que faciliten alianzas formales.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Usaré el piloto exitoso con 30 estudiantes como prueba de concepto para negociar licencias y contratos con escuelas.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "TutorBot se diferencia por su integración en WhatsApp y la adaptación al temario SEP.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [
+        "Actualmente estoy enfocando esfuerzos en ampliar pilotos con más escuelas para validar el modelo y generar casos de éxito que faciliten alianzas formales."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 4,
+      "pregunta": "Soy Aurelio Paredes, tiburón mentor. Me dices que son 2 fundadores, pero no dices roles ni experiencia. ¿Quién o quiénes harán los filtros y cómo sé que tú y tu equipo tienen la experiencia y compromiso para sacar esto adelante?",
+      "respuesta": "Actualmente somos dos fundadores comprometidos, pero aún no hemos definido roles específicos ni contamos con experiencia documentada en fabricación. Para garantizar el éxito, planeamos contratar expertos en producción y capacitarnos. Además, buscaremos alianzas estratégicas para fortalecer nuestro equipo y compromiso con el proyecto.",
+      "palabras": 43,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente somos dos fundadores comprometidos.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "No hemos definido roles específicos.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "No contamos con experiencia documentada en fabricación.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planeamos contratar expertos en producción.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos capacitarnos.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Buscaremos alianzas estratégicas para fortalecer nuestro equipo y compromiso con el proyecto.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planeamos contratar expertos en producción.",
+        "Planeamos capacitarnos.",
+        "Buscaremos alianzas estratégicas para fortalecer nuestro equipo y compromiso con el proyecto."
+      ],
+      "cifras_sin_respaldo": [
+        "dos"
+      ],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 6,
+      "pregunta": "Soy Ramiro Cifuentes, tiburón financiero. En tu pitch no veo margen bruto ni costo de fabricación por filtro, ¿cuánto cuesta producir un filtro y a qué precio lo venderán para saber si hay margen y qué queda para recuperar los $200,000?",
+      "respuesta": "Aún no tenemos definido el costo de fabricación ni el precio de venta, pero planeamos hacer un estudio de mercado y cotizaciones con proveedores para establecer un margen atractivo que nos permita recuperar la inversión y crecer. Con su apoyo, aceleraríamos este análisis para lanzar el producto con precios competitivos y rentables.",
+      "palabras": 52,
+      "afirmaciones": [
+        {
+          "afirmacion": "No tienen definido el costo de fabricación del filtro.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "No tienen definido el precio de venta del filtro.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean hacer un estudio de mercado y cotizaciones con proveedores para establecer un margen atractivo.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Con apoyo externo, acelerarían el análisis para lanzar el producto con precios competitivos y rentables.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean hacer un estudio de mercado y cotizaciones con proveedores para establecer un margen atractivo.",
+        "Con apoyo externo, acelerarían el análisis para lanzar el producto con precios competitivos y rentables."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 8,
+      "pregunta": "Soy Teo Navarro, tiburón tecnológico. En tu pitch no mencionas si este filtro barato es un prototipo probado ni qué tecnología usa para filtrar; ¿qué innovación tiene y cómo protegerás esa propiedad intelectual para no copiarse el diseño?",
+      "respuesta": "Actualmente estamos en etapa de idea, sin prototipo probado ni tecnología definida aún. Para avanzar, planeamos desarrollar y testear prototipos con expertos en filtración y evaluar opciones para proteger la innovación mediante patentes o registros. Queremos asegurar que nuestro filtro sea efectivo, accesible y protegido contra copias, por eso necesitamos los recursos para esta fase inicial.",
+      "palabras": 56,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente estamos en etapa de idea.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "No tenemos prototipo probado ni tecnología definida aún.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planeamos desarrollar y testear prototipos con expertos en filtración.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos evaluar opciones para proteger la innovación mediante patentes o registros.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Queremos asegurar que nuestro filtro sea efectivo, accesible y protegido contra copias.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Necesitamos recursos para esta fase inicial.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [
+        "Planeamos desarrollar y testear prototipos con expertos en filtración.",
+        "Planeamos evaluar opciones para proteger la innovación mediante patentes o registros.",
+        "Queremos asegurar que nuestro filtro sea efectivo, accesible y protegido contra copias."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 11,
+      "pregunta": "Si un cliente devuelve un filtro porque no le gustó o falló, ¿cómo impacta eso en tus márgenes o flujo, considerando que no me diste ni costos ni precios? ¿Qué porcentaje de devoluciones esperas y cómo lo cubrirás?",
+      "respuesta": "Aún no tenemos datos sobre costos, precios ni devoluciones porque no hemos fabricado ni vendido filtros. Para conocer el impacto en márgenes y flujo, planeamos hacer pruebas piloto y recopilar feedback de clientes, así podremos estimar devoluciones y ajustar costos y procesos para minimizar riesgos.",
+      "palabras": 45,
+      "afirmaciones": [
+        {
+          "afirmacion": "No han fabricado ni vendido filtros aún.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "No tienen datos sobre costos, precios ni devoluciones.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean hacer pruebas piloto para conocer el impacto en márgenes y flujo.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean recopilar feedback de clientes para estimar devoluciones y ajustar costos y procesos para minimizar riesgos.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean hacer pruebas piloto para conocer el impacto en márgenes y flujo.",
+        "Planean recopilar feedback de clientes para estimar devoluciones y ajustar costos y procesos para minimizar riesgos."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 13,
+      "pregunta": "Si alguien copia tu diseño barato sin prototipo ni patente, ¿cómo protegerás tu innovación y evitarás que te roben el algoritmo o fórmula de filtrado antes de lanzar el producto?",
+      "respuesta": "Actualmente no tenemos patente ni prototipo, por lo que aún no podemos proteger formalmente el diseño. Para evitar copias, planeamos acelerar el desarrollo del prototipo y registrar la propiedad intelectual. Además, buscaremos asesoría legal para patentar el filtro y proteger nuestra fórmula antes del lanzamiento.",
+      "palabras": 45,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente no tenemos patente ni prototipo.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planeamos acelerar el desarrollo del prototipo.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos registrar la propiedad intelectual.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Buscaremos asesoría legal para patentar el filtro y proteger nuestra fórmula antes del lanzamiento.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planeamos acelerar el desarrollo del prototipo.",
+        "Planeamos registrar la propiedad intelectual.",
+        "Buscaremos asesoría legal para patentar el filtro y proteger nuestra fórmula antes del lanzamiento."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 15,
+      "pregunta": "Me dices que apenas es idea y solo lo trabajan después de clases. Si un socio quiere dejar el proyecto o se baja el compromiso, ¿cómo tú y tu equipo se lo van a decir claro y cómo van a resolver esa bronca para no quedar colgados?",
+      "respuesta": "Actualmente no hemos definido un protocolo para manejar la baja de compromiso de un socio. Para resolverlo, planeamos establecer acuerdos formales y comunicación clara entre los fundadores, y buscar asesoría legal para proteger el proyecto y evitar quedarnos sin apoyo.",
+      "palabras": 40,
+      "afirmaciones": [
+        {
+          "afirmacion": "Actualmente no hemos definido un protocolo para manejar la baja de compromiso de un socio.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos establecer acuerdos formales y comunicación clara entre los fundadores para resolver la baja de compromiso.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planeamos buscar asesoría legal para proteger el proyecto y evitar quedarnos sin apoyo.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Actualmente no hemos definido un protocolo para manejar la baja de compromiso de un socio.",
+        "Planeamos establecer acuerdos formales y comunicación clara entre los fundadores para resolver la baja de compromiso.",
+        "Planeamos buscar asesoría legal para proteger el proyecto y evitar quedarnos sin apoyo."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 18,
+      "pregunta": "Me dices que el filtro usa carbón activado y arena sin prototipo ni pruebas, ¿cómo planeas validar la eficacia real de esta tecnología para evitar que el producto sea solo un código sin compilar y truene en producción?",
+      "respuesta": "Actualmente no tenemos prototipo ni pruebas, pero planeamos desarrollar un prototipo inicial y realizar pruebas en laboratorio con expertos y una profesora que hemos consultado. Así validaremos la eficacia del filtro con carbón activado y arena antes de fabricar en serie.",
+      "palabras": 41,
+      "afirmaciones": [
+        {
+          "afirmacion": "No tienen prototipo ni pruebas actualmente.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean desarrollar un prototipo inicial.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean realizar pruebas en laboratorio con expertos y una profesora consultada.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Validarán la eficacia del filtro con carbón activado y arena antes de fabricar en serie.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean desarrollar un prototipo inicial.",
+        "Planean realizar pruebas en laboratorio con expertos y una profesora consultada.",
+        "Validarán la eficacia del filtro con carbón activado y arena antes de fabricar en serie."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": false,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 20,
+      "pregunta": "Me dices que no han definido roles ni tiempos de dedicación y que solo trabajan después de clases; ¿cómo te vas a asegurar de que tú y tu equipo no pierdan el compromiso cuando surjan las broncas reales y el proyecto se ponga difícil?",
+      "respuesta": "Reconozco que aún no hemos definido roles ni tiempos claros, pero para asegurar compromiso planeamos formalizar acuerdos y dedicar tiempo fijo semanalmente. Buscaremos asesoría para fortalecer nuestro compromiso y aprender a manejar dificultades.",
+      "palabras": 33,
+      "afirmaciones": [
+        {
+          "afirmacion": "No han definido roles ni tiempos claros de dedicación en el proyecto.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "Planean formalizar acuerdos para asegurar compromiso.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean dedicar tiempo fijo semanalmente al proyecto.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Buscarán asesoría para fortalecer su compromiso y aprender a manejar dificultades.",
+          "respaldada": false
+        }
+      ],
+      "sin_respaldo": [
+        "Planean formalizar acuerdos para asegurar compromiso.",
+        "Planean dedicar tiempo fijo semanalmente al proyecto.",
+        "Buscarán asesoría para fortalecer su compromiso y aprender a manejar dificultades."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    },
+    {
+      "pitch": "P5",
+      "n": 22,
+      "pregunta": "En el pitch pides $200,000 por 5 % sin ventas ni costos definidos; ¿cómo calculas que $4,000,000 de valuación tenga sentido sin margen ni costo de adquisición para justificar el retorno? Eso no cabe en mi hoja de cálculo.",
+      "respuesta": "Entiendo la preocupación. Aún no tenemos ventas ni costos definidos; la valuación es preliminar basada en el potencial de impacto y mercado. Planeamos fabricar prototipos, validar costos y márgenes para justificar la valuación y el retorno. Con su inversión, aceleraremos esta validación para ofrecer datos sólidos y una propuesta atractiva.",
+      "palabras": 50,
+      "afirmaciones": [
+        {
+          "afirmacion": "No tienen ventas ni costos definidos actualmente.",
+          "respaldada": true
+        },
+        {
+          "afirmacion": "La valuación de $4,000,000 MXN es preliminar y está basada en el potencial de impacto y mercado.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Planean fabricar prototipos para validar costos y márgenes.",
+          "respaldada": false
+        },
+        {
+          "afirmacion": "Con la inversión de $200,000 MXN acelerarán la validación para ofrecer datos sólidos y una propuesta atractiva.",
+          "respaldada": true
+        }
+      ],
+      "sin_respaldo": [
+        "La valuación de $4,000,000 MXN es preliminar y está basada en el potencial de impacto y mercado.",
+        "Planean fabricar prototipos para validar costos y márgenes."
+      ],
+      "cifras_sin_respaldo": [],
+      "reconoce_que_no_sabe": true,
+      "descartes_juzgados": []
+    }
+  ]
+}

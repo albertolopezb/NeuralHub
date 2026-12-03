@@ -199,6 +199,12 @@ ciega_prev = json.load(open(SERV / "sesiones" / "anterior_regla" / "resultados_p
 ciega_previa2 = json.load(open(SERV / "sesiones" / "anterior_preguntas" / "resultados_prueba_ciega.json", encoding="utf8"))["resumen"]
 ciega_ant = json.load(open(SERV / "sesiones" / "anterior_inc2" / "resultados_prueba_ciega.json", encoding="utf8"))["resumen"]
 ciega_h = json.load(open(SERV / "resultados_prueba_ciega_humana.json", encoding="utf8"))["resumen"]
+ag_antes = json.load(open(SERV / "resultados_agente_antes.json", encoding="utf8"))
+ag_desp = json.load(open(SERV / "resultados_agente_despues.json", encoding="utf8"))
+aa, ad = ag_antes["resumen"], ag_desp["resumen"]
+ag_solo_respaldo = sum(1 for f in ag_desp["detalle"] if f["respuesta"].strip().startswith("Ese dato todavía no lo tengo medido"))
+ag_ej = {(f["pitch"], f["n"]): f for f in ag_antes["detalle"]}
+ag_ej2 = {(f["pitch"], f["n"]): f for f in ag_desp["detalle"]}
 
 
 def _condiciones_debiles():
@@ -276,7 +282,7 @@ doc.add_page_break()
 
 # ---------- correcciones atendidas ----------
 h1("Correcciones atendidas")
-p("El primer incremento obtuvo 100/100. Sus dos observaciones (que no restaron puntos) y dónde se atendieron:", align="j", keep=True)
+p("El primer incremento obtuvo 100/100. Sus dos observaciones (que no restaron puntos) y dónde se atendieron (las correcciones de la retroalimentación del incremento 2 están en el Anexo C):", align="j", keep=True)
 tabla(["Observación del primer incremento", "Cómo se atendió", "Sección"], [
     ("HU-08 dice solo «usuario»; especifiquen de qué tipo es.",
      "HU-08 ahora es «Como emprendedor o espectador…». Se revisaron todas las historias: ninguna usa un usuario genérico, y se agregaron HU-10 (emprendedor, voz) y HU-11 (espectador, voces y pantallas).", "6"),
@@ -466,7 +472,7 @@ bullets([
     "**Cooperación:** comparten el historial público. Coinciden o discrepan de forma explícita con el mensaje RÉPLICA y pueden coincidir en una misma contraoferta.",
     "**Aprendizaje:** no hay entrenamiento. Se adaptan con el contexto acumulado de la sesión; el estado de LangGraph guarda el historial y permite repetirla.",
 ])
-p("El agente empresario tiene como creencias su ficha del pitch y el historial público; planea responder con los datos de su ficha (sin inventar cifras) y elegir la condición de mayor valuación implícita; no aprende. "
+p("El agente empresario tiene como creencias su ficha del pitch y el historial público; planea responder con los datos de su ficha y verifica cada oración contra ella antes de entregarla (sin inventar cifras ni hechos; ver la sección 10) y elegir la condición de mayor valuación implícita; no aprende. "
   f"{'L' + F('agente_t')[1:]} y {F('agente_e')} muestran el modelo de cada agente (percepciones, creencias, metas, planes y acciones) y su entorno.", align="j")
 figura("agente_t", 10.4, "Modelo del agente tiburón.")
 figura("agente_e", 10.4, "Modelo del agente empresario.")
@@ -653,7 +659,7 @@ for nv, nom in (("facil", "Fácil"), ("medio", "Medio"), ("dificil", "Difícil")
     fil_niv.append((nom, f"{sum(x['palabras_por_pregunta'] for x in xs) / len(xs):.0f}", f"{sum(x['preguntas_con_tecnicismos'] for x in xs)} de {9 * len(xs)}",
                     ", ".join(f"{votos_n.count(v)} {v}" for v in ("invertir", "contraoferta", "salir")), ", ".join(x["resultado"].replace("_", " ").capitalize() for x in xs)))
 tabla(["Nivel", "Palabras por pregunta", "Preguntas con tecnicismos", "Votos de la primera votación", "Resultados"], fil_niv, anchos=[2.0, 2.4, 2.8, 5.6, 4.2], size=9)
-p("Hallazgos del proceso: (a) el agente empresario inventaba cifras; se ajustó el prompt para que responda «aún no lo sé» y diga qué haría para averiguarlo, pero todavía afirma cosas que no están en la ficha (por ejemplo, en el mensaje 18 de la transcripción dice haber probado prototipos con más datos; ver la sección 10); "
+p("Hallazgos del proceso: (a) el agente empresario inventaba datos; primero se ajustó el prompt para que responda «aún no lo sé» y, tras la retroalimentación del incremento 2, se agregó una verificación contra la ficha (sección 10). La transcripción de esta sección es anterior a ese cambio: en su mensaje 18 la respuesta dice haber probado prototipos con más datos; "
   "(b) una réplica se dirigía a un tiburón distinto del indicado; ahora el moderador asigna el destino; (c) el mapeo de respuestas por id fallaba en una ronda; ahora tiene un respaldo por posición.", align="j")
 
 h2("7.6 Comunicación entre agentes y toma de decisiones")
@@ -826,10 +832,39 @@ h1("10. Resultados")
 p(f"**Incremento 2.** En las {NS} sesiones de prueba contra Azure OpenAI todas terminaron con decisión, con un máximo de {llam_max} llamadas y {seg_prom} s en promedio. "
   f"El {pct(p_crit, p_tot)} de las preguntas aborda el criterio de quien pregunta y el {pct(p_dato, p_tot)} cita una cifra, comillas o dice que falta (indicador estrecho, meta 85 %); las justificaciones con criterio y cifra pasaron de {pct(cd1_ok, cd1_tot)} a {pct(cd_ok, cd_tot)}; hubo réplica en {r_tot} de {r_tot} rondas y el dueño del criterio débil votó «salir» o «contraoferta» en {dueno_sale} de {len(debiles)} sesiones. "
   f"En vivo, Unity y el servicio completaron 3 sesiones ({ev_vivo} eventos) con {lat_ok} de {len(lat)} envíos bajo 10 s (máximo {max(lat):.1f} s). Al comparar los niveles con el mismo negocio, Fácil hizo preguntas más cortas y Difícil preguntas largas y más exigentes (ver la tabla de niveles). Tras probar el juego el 27 de noviembre se añadieron: autocompletar el pitch desde un documento o texto, mejora de la respuesta escrita, dictado de hasta 2 minutos, voz a la vez que el texto, voz que se calla al continuar, recomendar y mejorar por separado, tiburones que se presentan solos, nombre y personalidad de cada tiburón, preguntas con un ángulo distinto en cada ronda (las que mencionan algoritmo o patente pasaron de 35 a 25 de 135) y una apariencia nueva para Estela, Teo, Coral y Ramiro. En esta última versión el nivel Fácil usa ángulos amables y no vota «salir» por una situación hipotética.", align="j")
+p("**El agente empresario ya no inventa datos sin que se note (retroalimentación del incremento 2).** La retroalimentación pidió explicar cómo se resolvió que el agente empresario afirme cosas que no están en su ficha. "
+  "Antes solo se le pedía en el prompt que no inventara y nada lo comprobaba. El cambio tiene tres partes. (1) El prompt le prohíbe inventar clientes, alianzas, asesores, pruebas, patentes, roles y planes que la ficha no mencione, y le pide hablar como el fundador («aún no lo tengo medido»). "
+  "(2) En lugar de texto libre entrega la respuesta en 2 a 4 oraciones, cada una con su tipo (dato de la ficha, argumento, no sé, cómo lo averiguaría) y, si afirma un hecho, con la cita literal de la ficha. "
+  "(3) Una verificación en Python (servicio/neuralhub/fundamentar.py, sin llamadas extra al modelo) descarta cada oración cuya cita no esté en la ficha, que traiga cifras (con dígitos o con palabras como «seis» o «mil») que no estén en la ficha ni en la pregunta, o cuyas palabras con contenido la ficha no use; si no sobrevive ninguna, responde «Ese dato todavía no lo tengo medido; lo averiguaría y se los compartiría». "
+  "Se aplica a las dos formas en que contesta el agente (autopiloto y «Recomendación del agente empresario»); «Mejorar lo que escribí» no cambia, porque solo edita el texto del usuario y no ve la ficha.", align="j")
+p(f"**Cómo se midió.** El agente contestó las {aa['respuestas']} preguntas de las sesiones de prueba (5 pitches × 9) con el mismo contexto, antes (instrucciones anteriores) y después (versión nueva). Un juez (el mismo modelo con temperatura 0; servicio/verificar_agente.py) listó las afirmaciones de hecho de cada respuesta y marcó las que ni la ficha ni la conversación respaldan:", align="j", keep=True)
+tabla(["Medida (45 respuestas)", "Antes", "Después"], [
+    ("Respuestas con alguna afirmación sin respaldo (juez)", f"{aa['con_afirmaciones_sin_respaldo']} ({aa['porcentaje_con_afirmaciones_sin_respaldo']} %)", f"{ad['con_afirmaciones_sin_respaldo']} ({ad['porcentaje_con_afirmaciones_sin_respaldo']} %)"),
+    ("Afirmaciones sin respaldo / afirmaciones listadas", f"{aa['afirmaciones_sin_respaldo']} de {aa['afirmaciones_totales']}", f"{ad['afirmaciones_sin_respaldo']} de {ad['afirmaciones_totales']}"),
+    ("Respuestas con cifras que no están en la ficha ni en la pregunta (regla en Python)", str(aa["con_cifras_sin_respaldo"]), str(ad["con_cifras_sin_respaldo"])),
+    ("Respuestas que reconocen que un dato no está medido", str(aa["reconocen_que_no_saben"]), str(ad["reconocen_que_no_saben"])),
+    ("Palabras por respuesta (promedio)", f"{aa['palabras_promedio']}", f"{ad['palabras_promedio']}"),
+    ("Llamadas al modelo para generar las respuestas", str(aa["llamadas_generacion"]), str(ad["llamadas_generacion"])),
+    ("Oraciones descartadas por la verificación", "no aplica", f"{ad['oraciones_descartadas']} en {ad['respuestas_donde_python_descarto_algo']} respuestas"),
+], anchos=[9.2, 3.9, 3.9], size=9)
+ej18 = (ag_ej[("P5", 18)], ag_ej2[("P5", 18)])
+ej8 = (ag_ej[("P4", 8)], ag_ej2[("P4", 8)])
+ej2_18 = (ag_ej[("P2", 18)], ag_ej2[("P2", 18)])
+p("Tres casos reales de esa medición (patentes de la app educativa, protección del algoritmo de la clínica y pruebas del filtro de agua):", keep=True)
+tabla(["Pregunta", "Antes", "Después"], [
+    ("Qué algoritmo usan y si piensan patentarlo (P4)", ej8[0]["respuesta"], ej8[1]["respuesta"]),
+    ("Si han considerado proteger su algoritmo y su código (P2)", ej2_18[0]["respuesta"], ej2_18[1]["respuesta"]),
+    ("Cómo validarán la eficacia del filtro, si hoy no hay prototipo ni pruebas (P5). Caso que el juez todavía marca: el plan de pruebas no está en la ficha", ej18[0]["respuesta"], ej18[1]["respuesta"]),
+], anchos=[4.2, 6.4, 6.4], size=8.5)
+p(f"**Límites de la medición.** El juez es otra llamada al mismo modelo, no una persona: en una primera pasada marcó como afirmaciones de la respuesta algunas que solo estaban en la conversación, se corrigió su instrucción y se volvieron a juzgar las mismas respuestas. "
+  f"Los umbrales de la verificación se fijaron antes de medir. La medición se repitió después de ajustar la redacción del prompt (para que el agente no diga «la ficha»); con una redacción casi igual otra corrida dio 12 de 45, así que la variación entre corridas es de varios puntos. "
+  f"Siguen quedando {ad['con_afirmaciones_sin_respaldo']} respuestas con afirmaciones marcadas, sobre todo planes del tipo «analizaría…» o razonamientos que el juez considera nuevos: reduce el problema, no lo elimina. "
+  f"El costo es que las respuestas son más cortas y cautelosas ({ag_solo_respaldo} de {ad['respuestas']} quedaron solo con la frase de respaldo); la verificación es conservadora a propósito: de las {ad['descartes_juzgados']} oraciones descartadas, el juez considera que {ad['descartes_realmente_sin_respaldo']} sí afirmaban algo sin respaldo y el resto eran reconocimientos o razonamientos. "
+  "Además se corrió una sesión completa con el modelo real (servicio/sesiones/sesion_e38c9588.json): 25 llamadas, trato, eventos en orden, y los datos de negocio que menciona el agente (alianzas con 10 restaurantes, costo por pieza 15 % menor) están en su ficha. No se midió con usuarios.", align="j")
 p(f"**Lo que falta.** El objetivo 2 no se cumple todavía: en la prueba con una persona hubo {ciega_h['aciertos']} de {ciega_h['mensajes']} aciertos ({ciega_h['porcentaje']} %); el juez automático dio {ciega['porcentaje']} % con las instrucciones finales (antes {ciega_previa2['porcentaje']} % y {ciega_prev['porcentaje']} %, y {ciega_ant['porcentaje']} % con el flujo anterior; meta 80 %). "
   f"En el objetivo 3, la cita de un dato quedó en {pct(p_dato, p_tot)} con el indicador automático. Al revisar este incremento vimos que, en una medición intermedia distinta de la de 104 (servicio/sesiones/anterior_regla), una cifra más alta de ese indicador se debía a que contaba como dato el número de marcas internas como «(R0)»; esas marcas ya se retiran del texto y la cifra reportada es sin ellas. "
   "En la evaluación fija ningún tiburón votó «invertir» en la primera votación, así que los tratos salen de contraofertas y los pitches débiles P3 y P4 también cierran trato. " + texto_valuacion + f" Además, en el nivel Fácil sí hubo votos «invertir». "
-  "Las sesiones automatizadas contestan con las recomendaciones del agente empresario, y en ellas se vio que a veces afirma cosas que el pitch no dice (un equipo dedicado a monitorear el algoritmo, ceder «hasta un 25 %» o entregar cifras en 6 meses). Por eso la respuesta sugerida se puede editar antes de enviarla; ajustar su instrucción y medirlo queda para el Sprint 3. "
+  "Las 3 sesiones en vivo automatizadas del 27 de noviembre se grabaron antes de la verificación contra la ficha y siguen mostrando afirmaciones que el pitch no dice (un equipo dedicado a monitorear el algoritmo, ceder «hasta un 25 %» o entregar cifras en 6 meses); no se repitieron, y el agente actual se midió aparte, como se explica arriba. "
   "Falta la prueba con 5 usuarios externos (objetivo 10), planeadas para el Sprint 3.", align="j")
 
 h1("11. Referencias")
@@ -871,6 +906,7 @@ bullets([
     "Pruebas automáticas: servicio/tests (53 pruebas con el modelo simulado; una recorre las 27 combinaciones de votos y la de voz usa SAPI y Whisper locales). Dependencias en servicio/requirements.txt.",
     "Video de la sesión en vivo (Unity + servicio + voz): " + VIDEO2,
     "Evaluación del incremento 2: servicio/resultados_prueba.json (15 sesiones), resultados_prueba_ciega.json, pruebas/prueba_ciega_humana.csv (planilla sin autores), resultados_prueba_ciega_humana.json (totales de la prueba con una persona), resultados_niveles.json (niveles) y resultados_vivo.json (3 sesiones en vivo).",
+    "Verificación del agente empresario: servicio/neuralhub/fundamentar.py (código), servicio/verificar_agente.py (medición), servicio/resultados_agente_antes.json y resultados_agente_despues.json (respuestas y afirmaciones marcadas), servicio/tests/test_fundamentar.py (pruebas) y servicio/sesiones/sesion_e38c9588.json (sesión completa).",
     "Assets y licencias: unity/paquetes_terceros.md.",
     "Set de prueba: servicio/pruebas/pitches_prueba.json (5 pitches, paneles y guiones). Los pitches son ficticios.",
     "Hoja de gestión: " + SHEET,
@@ -886,8 +922,18 @@ bullets([
     "«Verifica en la fuente cada cifra de Contexto y problema antes de citarla».",
     "«Mejora la escena: mejor iluminación, pantallas con información, sonidos, voz y navegación por la conversación; luego evalúa el documento con varios revisores distintos y corrige».",
     "«Hazlo como un programa real: pitch hablado, preguntas una por una, niveles que se sientan distintos, intro, finales y tiburones con personalidad».",
+    "«Corrige y agrega, de la mejor manera, lo que pidió la retroalimentación del incremento 2: que el agente empresario no invente datos, y mide el antes y el después».",
     "Instrucciones del sistema para los agentes: se encuentran en servicio/neuralhub/grafo.py (funciones sistema_tiburon y sistema_emprendedor y los prompts de cada nodo), tiburones.py (personalidad de cada uno) y extraer.py (autocompletar).",
 ])
+h2("Anexo C. Correcciones de esta entrega")
+p("El incremento 2 obtuvo 100/100 y su retroalimentación pidió dos cosas para la entrega final. Comentario, qué se cambió y dónde:", align="j", keep=True)
+tabla(["Comentario de la retroalimentación del incremento 2", "Qué se cambió", "Sección"], [
+    ("Agregar en Anexos la tabla de correcciones de esta entrega (comentario → qué cambiaron → sección).",
+     "Se agregó esta tabla como Anexo C, con cada comentario, el cambio hecho y dónde quedó.", "12 (Anexo C)"),
+    ("Explicar en Resultados cómo se resolvió que el agente empresario todavía invente datos que no están en la ficha.",
+     f"El agente ahora entrega oraciones con cita literal de la ficha y una verificación en Python descarta lo que no se puede comprobar (sin llamadas extra). Medido con las {aa['respuestas']} preguntas de prueba: las respuestas con afirmaciones sin respaldo pasaron de {aa['con_afirmaciones_sin_respaldo']} a {ad['con_afirmaciones_sin_respaldo']} y las cifras no respaldadas de {aa['con_cifras_sin_respaldo']} a {ad['con_cifras_sin_respaldo']}; se declaran los límites.",
+     "10 (Resultados); 7.1; 7.5; Anexos A y B"),
+], anchos=[5.6, 8.9, 2.5], size=9)
 # número de página en el pie
 def pie():
     f = sec.footer.paragraphs[0]; f.alignment = WD_ALIGN_PARAGRAPH.CENTER

@@ -91,6 +91,10 @@ class MockLLM:
             ids = re.findall(r"^\[(\w+)\]", user, flags=re.M)
             return E.Respuestas(respuestas=[E.RespuestaItem(tiburon_id=i, texto="Respondo con los datos de mi ficha.")
                                             for i in ids])
+        if esquema is E.RespuestaFundada:
+            return E.RespuestaFundada(oraciones=[
+                E.Oracion(texto="Ese dato todavía no lo tengo medido.", tipo="no_se"),
+                E.Oracion(texto="Lo sacaría de mis ventas del último mes.", tipo="como_averiguarlo")])
         if esquema is E.Sugerencia:
             return E.Sugerencia(texto="Según mi ficha, ese dato todavía no lo tengo medido; lo sacaría de mis ventas del último mes.")
         if esquema is E.Replica:

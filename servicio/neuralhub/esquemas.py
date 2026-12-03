@@ -52,3 +52,17 @@ class Reporte(BaseModel):
 
 class Sugerencia(BaseModel):
     texto: str = Field(description="Respuesta sugerida, en primera persona, que el emprendedor puede decir tal cual o ajustar.")
+
+
+class Oracion(BaseModel):
+    texto: str = Field(description="Una oración de la respuesta, en primera persona.")
+    tipo: Literal["dato_de_la_ficha", "argumento", "no_se", "como_averiguarlo"] = Field(
+        description="dato_de_la_ficha: afirma un hecho del negocio y SOLO puede usar lo que dice la ficha. "
+                    "argumento: razonamiento que une datos de la ficha sin agregar hechos nuevos. "
+                    "no_se: reconoce que ese dato no está en la ficha. "
+                    "como_averiguarlo: dice cómo se obtendría un dato que falta, sin prometer cifras ni fechas.")
+    cita: str = Field(default="", description="Solo para dato_de_la_ficha: copia LITERAL (palabra por palabra) del fragmento de la ficha que respalda la oración.")
+
+
+class RespuestaFundada(BaseModel):
+    oraciones: list[Oracion] = Field(description="La respuesta completa dividida en oraciones (de 2 a 4).")
